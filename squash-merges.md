@@ -8,3 +8,7 @@ Squash merge loses the history on the development branch, and replaces it with a
 Mainly I think the argument one was or the other is: do you want to see that history in the longer term? What is that history?
 
 On most projects I've worked on, what lives on the development branch is a load of crap, with "whoops, try again" style commits.
+
+with db migrations applied to live database, some kind of associativity(?) law would be nice to have on all commits on master: going to an arbitrary commit, running migrations, then going to an arbitrary future commit and running migrations, (x n times) and finally at the head of master running migrations. No matter which / how many arbitrary intermediate commits are chosen, the end database should end up the same. If people are messing with bugfixing migrations on dev branches and then merging that messing into the master history, that can break this invariant - because they probably didn't add fixup migrations but instead edited, because "they were on a dev branch".
+
+"I'm on a dev branch" .. not if your dev branch history is merged to master, you aren't.
