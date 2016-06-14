@@ -14,3 +14,6 @@ with db migrations applied to live database, some kind of associativity(?) law w
 "I'm on a dev branch" .. not if your dev branch history is merged to master, you aren't.
 
 If you're doing a bunch of dev on a dev branch that touches a lot of things (rather than feature-specific dev branches) maybe you *do* want that history preserved. Or maybe you shouldn't be doing that. (telltale sign: branches called 'benc-dev' rather than 'benc-widget-impl-dev')
+
+another invariant: each commit in history passed the test suite successfully. this fails with dev branches. useful for bisecting semi-automatically. I'd like this although I've never managed to have a project where this was required. (it can be expensive if you're making lots of commits, but a squash merge solves that)
+
