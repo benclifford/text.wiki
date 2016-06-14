@@ -8,4 +8,4 @@ docker as a packaging mechanism (vs eg RPM, dpkg, nix)
 
  * when there is not a wide graph of expensive-to-install dependencies, this is ok - eg a series of four libraries that each needs the previous one to build.
 
- * copes with things like Haskell `stack` which want to maintain their own cache directories that aren't "packaged" in the RPM sense.
+ * copes with things like Haskell `stack` which want to maintain their own cache directories that aren't "packaged" in the RPM sense of having explicitly exposed package files, but are still package-like.
