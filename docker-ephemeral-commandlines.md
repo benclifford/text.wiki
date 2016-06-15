@@ -1,8 +1,9 @@
 'c' command
 
 ## NFS Workstation cluster style
-Influenced by use of NFS workstation clusters in late 1990s early 200s but s/workstation/container/
-Home directory is shared. No other file system are. (or in multi-user case, all home directories are shared).
+Influences: NFS workstation clusters in late 1990s early 200s but s/workstation/container/. Stack.
+
+Home directory is shared. No other file systems are. (or in multi-user case, all home directories are shared).
 
 User names/user id numbers for "regular users" are common between all containers. Only things writing into that shared space should be using those user ids. In individual containers, can have system local users but they aren't allowed to write into shared space.
 
