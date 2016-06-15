@@ -1,6 +1,14 @@
 'c' command
 
-NFS style - but with added property that you can mess as root differently - you're impacting *less* rather than *more* by running as root
+## NFS Workstation cluster style
+Influenced by use of NFS workstation clusters in late 1990s early 200s but s/workstation/container/
+Home directory is shared. No other file system are. (or in multi-user case, all home directories are shared).
+
+User names/user id numbers for "regular users" are common between all containers. Only things writing into that shared space should be using those user ids. In individual containers, can have system local users but they aren't allowed to write into shared space.
+
+In the case of persistent services, shared space is not just shared with other kinds of container, but also with past/future selves of this particular container, and so shared user ids must be used for all persistent files - eg for a jenkins server, we need a system-wide CI user, rather than the local 'jenkins' user create during `apt-get install jenkins`.
+
+Like workstations but with added property that you can mess as root differently - you're impacting *less* rather than *more* by running as root because you can have a new container whenever you want.
 
 cost to startup, encouraging a style of putting lots of commands separated by &&
 esp in degenerate case where my postgres image starts up a DB even if you only want it for client mode. (maybe that should be separated/parameterised?)
