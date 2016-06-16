@@ -15,3 +15,5 @@ cost to startup, encouraging a style of putting lots of commands separated by &&
 esp in degenerate case where my postgres image starts up a DB even if you only want it for client mode. (maybe that should be separated/parameterised?)
 
 how to deal with long running containers / containers that host services that need all users? in one deployment I have users supplied through an LDAP server, although some kind of munging of host-side /etc/password and mounting all of /home would also work without needing the cost of an nscd on each container.
+
+even though you starts as user X, and inside the container end up running as user X (albeit with root access inside your container), you still need root on the host to interact with docker. Although the `c` command could be setuid/setgid and enforce restrictions? That still allows execution of arbitrary docker images, but as I'm happy for users to run arbitrary commands as root inside any container, I'm not that fussed (?). There's probably a range of attacks there.
