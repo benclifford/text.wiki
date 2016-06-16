@@ -9,7 +9,7 @@ User names/user id numbers for "regular users" are common between all containers
 
 In the case of persistent services, shared space is not just shared with other kinds of container, but also with past/future selves of this particular container, and so shared user ids must be used for all persistent files - eg for a jenkins server, we need a system-wide CI user, rather than the local 'jenkins' user create during `apt-get install jenkins`.
 
-Like workstations but with added property that you can mess as root differently - you're impacting *less* rather than *more* by running as root because you can have a new container whenever you want.
+Like workstations but with added property that you can mess as root differently - you're impacting *less* rather than *more* by running as root because you can have a new container whenever you want. (c.f. having root on your own workstation that no one else uses but is in a workstation cluster)
 
 cost to startup, encouraging a style of putting lots of commands separated by &&
 esp in degenerate case where my postgres image starts up a DB even if you only want it for client mode. (maybe that should be separated/parameterised?)
