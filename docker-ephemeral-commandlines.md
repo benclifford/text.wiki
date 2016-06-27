@@ -23,3 +23,5 @@ As I was originally expecting containers in these style to really be ephemeral, 
 A different approach was to have 'userenv' persistent container with ssh running on a different port - so you can run a screen session inside that container. The approach above has more containers (almost one per process) rather than being VM-like.
 
 Managing what gets shared into the container beyond ~ overlaps a bit with using autofs on NFS to provide a command list of mount points that are available everywhere.
+
+Re-entrant in the sense that (if docker is shared properly) then we can call c inside a c-container and that will still work (although with docker style semantics of volume mounts, which are against the host container)
