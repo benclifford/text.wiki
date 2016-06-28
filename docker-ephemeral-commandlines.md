@@ -25,3 +25,5 @@ A different approach was to have 'userenv' persistent container with ssh running
 Managing what gets shared into the container beyond ~ overlaps a bit with using autofs on NFS to provide a command list of mount points that are available everywhere.
 
 Re-entrant in the sense that (if docker is shared properly) then we can call c inside a c-container and that will still work (although with docker style semantics of volume mounts, which are against the host container - but mounting paths at the same place on inside/outside and keeping same user-ids makes this work mostly ok)
+
+What about trying to run this in an environment where you don't have to trust your users to not abuse root? Make 'c' setuid so it can start containers without user needing root access. Restrict what options can go to docker: for example, if you're going to let user have root access within the container, you can't let them mount arbitrary volumes. (even mounting their home directory might be dodgy in circumstances where there are files in there owned by someone else, which is unusual but legal - and I've definitely done it myself in the past)
