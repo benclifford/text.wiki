@@ -19,13 +19,17 @@ Deploy means differnet things in different places, but at least in my experience
 # notation
 For a, b git tree-ish values, always in a sensible order.
 
-a → b means "deploy a then deploy b"
+a ↝ b means "deploy a then deploy b"
 
-a → (b → c) means "deploy a then deploy c"
+a ↝ (b ↝ c) means "deploy a then deploy c"
 
-(a → b) → c means "deploy a then deploy b then deploy c"
+(a ↝ b) ↝ c means "deploy a then deploy b then deploy c"
 
-In general, l → r means "deploy the sequence of deploys specified by l and then deploy the final version on r, and evaluate to the final version of r omitting any intermediate deploys of r"
+In general, l ↝ r means "deploy however l wants to, then deploy the final version on r"
+
+There's an additional rule that says history should be forgettable:
+
+l ↝ r = r
 
 # subsequence view
 
