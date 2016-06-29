@@ -7,7 +7,7 @@ aim is to do a wide-area London-centric pubcrawl involving lots of different for
 * croydon tramlink
 * dangleway
 * thames clipper
-* epping/ongor heritage railway (steam)
+* epping/ongar heritage railway (steam)
 * bus - ideally routemaster (route 15?)
 * ducktour
 * greenwich foot tunnel
