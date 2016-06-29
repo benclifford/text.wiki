@@ -10,11 +10,11 @@ Working with git master, we have a bunch of commits (actually not linear, becaus
 
 We can deploy(*) E. But more likely we deployed A, then deployed a later version C, and then deployed a later version E. We would like what we have at the end to be the same, either way. (that's what I'm using the term associativity for).
 
-* deploy means at least: run through cached build system; deploy with database migrations.
+Deploy means at least: run through cached build system; deploy with database migrations.
 
-bad dependency checking/cache invalidation (the famous CS problem) - need to "make clean" to make something build, because it builds from clean but not with previous version's detritus around. More awkwardly, I've seen a sequence of commits with GHC JS  A -> B -> C -> D where  building A then D fails but building A, B, C, D in sequence works.
+* in the build system, bad dependency checking/cache invalidation (the famous CS problem) - need to "make clean" to make something build, because it builds from clean but not with previous version's detritus around. More awkwardly, I've seen a sequence of commits with GHC JS  A -> B -> C -> D where  building A then D fails but building A, B, C, D in sequence works.
 
-fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema)
+* fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema)
 
 # notation
 For a, b git tree-ish values, always in a sensible order.
