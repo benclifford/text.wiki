@@ -12,3 +12,4 @@ aim is to do a wide-area London-centric pubcrawl involving lots of different for
 * ducktour
 * greenwich foot tunnel
 * boris bike (!)
+* eurostar
