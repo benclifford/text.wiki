@@ -12,6 +12,6 @@ We can deploy(*) E. But more likely we deployed A, then deployed a later version
 
 * deploy means at least: run through cached build system; deploy with database migrations.
 
-bad dependency checking/cache invalidation (the famous CS problem)
+bad dependency checking/cache invalidation (the famous CS problem) - need to "make clean" to make something build, because it builds from clean but not with previous version's detritus around. More awkwardly, I've seen a sequence of commits with GHC JS  A -> B -> C -> D where  building A then D fails but building A, B, C, D in sequence works.
 
 fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema)
