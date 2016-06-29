@@ -27,3 +27,7 @@ a → (b → c) means "deploy a then deploy c"
 
 In general, l → r means "deploy the sequence of deploys specified by l and then deploy the final version on r, and evaluate to the final version of r omitting any intermediate deploys of r"
 
+# subsequence view
+
+Given a sequence of versions, deploying a random subsequence (in order) including the final version should yield the same result as deploying any other random subsequence in order including the final version.
+
