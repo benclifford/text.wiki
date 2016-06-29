@@ -25,7 +25,7 @@ a ↝ (b ↝ c) means "deploy a then deploy c"
 
 (a ↝ b) ↝ c means "deploy a then deploy b then deploy c"
 
-In general, l ↝ r means "deploy however l wants to, then deploy the final version on r"
+In general, l ↝ r means "deploy however l wants to, then deploy the final version from r"
 
 There's an additional rule that says history should be forgettable:
 
