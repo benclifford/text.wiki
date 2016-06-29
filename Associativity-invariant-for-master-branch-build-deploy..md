@@ -14,7 +14,7 @@ Deploy means at least: run through cached build system; deploy with database mig
 
 * in the build system, bad dependency checking/cache invalidation (the famous CS problem) - need to "make clean" to make something build, because it builds from clean but not with previous version's detritus around. More awkwardly, I've seen a sequence of commits with GHC JS  A -> B -> C -> D where  building A then D fails but building A, B, C, D in sequence works.
 
-* fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema)
+* fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema). For example if you're fiddling with migrations to make them work, on what you regard as a dev branch and then merge the whole history of that dev branch into master: now you're fiddling with migrations on master.
 
 # notation
 For a, b git tree-ish values, always in a sensible order.
