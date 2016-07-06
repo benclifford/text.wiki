@@ -6,4 +6,6 @@ different strategies I have encountered:
 
 * build master. if it builds, tag it 'green'. separate manual action to deploy, which deploys 'green' rather than than 'master'. so green has the effect of being a branch that follows along behind master and, in the absence of ongoing development, catches up to it. having a manual deploy can lead to: "I know its a bit broken, but thats ok because we won't deploy it yet" rot.
 
+fascist strategy i'd like (but expensive):
+every commit has been tested before it is allowed to be present in the history of master. encourages squash merging. makes bisecting more useful.
 
