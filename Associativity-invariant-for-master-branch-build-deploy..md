@@ -16,6 +16,8 @@ Deploy means differnet things in different places, but at least in my experience
 
 * fiddling with database migrations - something to do with storing diffs in version control, rather than storing the levels and letting deployment compute the diffs from version control. (which is hard because migrations can do more than adjusting schema). For example if you're fiddling with migrations to make them work, on what you regard as a dev branch and then merge the whole history of that dev branch into master: now you're fiddling with migrations on master. An argument for squash merges.
 
+* in the deploy system which deploys .deb packages into sort-of-transient docker containers, we can do two things: i) upgrade the .deb using apt, and ii) create a new transient container and install the .deb as a first install. These should behave the same.
+
 # notation
 For a, b git tree-ish values, always in a sensible order.
 
