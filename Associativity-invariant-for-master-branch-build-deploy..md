@@ -10,7 +10,7 @@ Working with git master, we have a bunch of commits (actually not linear, becaus
 
 We can deploy E. But more likely we deployed A, then deployed a later version C, and then deployed a later version E. We would like what we have at the end to be the same, either way. (that's what I'm using the term associativity for).
 
-Deploy means differnet things in different places, but at least in my experience: run through a caching build system (eg. make); deploy with database migrations.
+Deploy means different things in different places, but at least in my experience: run through a caching build system (eg. make); deploy with database migrations.
 
 * in the build system, bad dependency checking/cache invalidation (the famous CS problem) - need to "make clean" to make something build, because it builds from clean but not with previous version's detritus around. More awkwardly, I've seen a sequence of commits with GHC JS  A -> B -> C -> D where  building A then D fails but building A, B, C, D in sequence works. Sometimes a make clean isn't even enough, when erroneous state is stored more globally (see [stack #2365](https://github.com/commercialhaskell/stack/issues/2365)).
 
