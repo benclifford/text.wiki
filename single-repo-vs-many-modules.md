@@ -5,3 +5,4 @@ git submodules quite awkward to work with. initial feeling is that it'll give mo
 
 are your modules going to be used by anything other than main application? if not, then don't version control separately.
 
+if you're having to synchronously re-deploy two components because theres a version incompatibility, that might be better handled by being in one repo.
