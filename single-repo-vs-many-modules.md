@@ -1,0 +1,7 @@
+for relatively small scale apps (small in deployment complexity rather than eg compute/data size)
+for various forms of linking between modules: compile time API / JSON-over-http API
+
+git submodules quite awkward to work with. initial feeling is that it'll give mono-repo feeling, but not really.
+
+are your modules going to be used by anything other than main application? if not, then don't version control separately.
+
