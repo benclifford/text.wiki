@@ -14,3 +14,5 @@ stuff to be merged to master. if it isn't ready to release, don't put it on mast
    that feature because you are blocked on the fact that master is broken. or you now have to branch off a separate release branch and  put in extra effort to bugfix on both branches. as the branches diverge this becomes harder. slippy slope to adding new dev features onto release branch because you want them out now.
 
  * easy slope to a release branch that is massively divergent from your dev branch (divergent as in some development has happened on release branch and some different development has happened on your dev branch)
+
+go read about continuous delivery. and dont' say "we'll do continuous delivery from our production branch"
