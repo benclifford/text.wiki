@@ -15,4 +15,8 @@ stuff to be merged to master. if it isn't ready to release, don't put it on mast
 
  * easy slope to a release branch that is massively divergent from your dev branch (divergent as in some development has happened on release branch and some different development has happened on your dev branch)
 
-go read about continuous delivery. and dont' say "we'll do continuous delivery from our production branch"
+ * go read about continuous delivery. and dont' say "we'll do continuous delivery from our production branch"
+
+
+
+ * if you're unconfident about merging stuff to master becaquse it might break things - get more confidence - what kind of testing did you expect to happen on master? do that testing on your own branch.
