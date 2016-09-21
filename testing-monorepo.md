@@ -16,6 +16,10 @@ maybe also allow detection of "we ran a build but the output hasn't changed"? th
 
 also tests are separate modules in the sense that we need to re-run beautilytics/python-rest-server integration if either is rebuilt, not just if beautilytics is rebuilt (because the dependency is a test-time/run-time dependency)
 
+trigger redeployment appropriately too - some stuff that is built is a deployment time dependency (eg if we rebuild the beautilytics dpkg, we need to redeploy that; and if we  rebuild spork, we need to rebuild stuff that depends on it).
+
+what does it look like for database stuff: if we add a migration, that goes into the beautilytics dpkg - does that mean when we redeploy beautilytics we need to redeploy everything that uses the database, because that's how we express that the database has been changed? if so, should "the database (schema)" be factored out into a separate module?
+
 beware building an overly elaborate system here. KISS.
 
 what stuff is written about this already?
