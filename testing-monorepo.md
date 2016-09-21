@@ -22,4 +22,7 @@ what does it look like for database stuff: if we add a migration, that goes into
 
 beware building an overly elaborate system here. KISS.
 
+explicit goal for what I want to do is re-use existing build/packaging systems and drive those - because rich ecosystems already fairly well packaged. don't want to re-package all that stuff. and output artefacts look all different - might be a dpkg, might be a docker image ID in a local docker repo ... want a system that knows how to order these builds appropriately.
+
+
 what stuff is written about this already?
