@@ -14,3 +14,8 @@ given a workdir, perhaps allow each package (in dependency order) to decide if i
 
 maybe also allow detection of "we ran a build but the output hasn't changed"? that's used in the beautilytics css generation, for example. but does that need to happen at this level? or is it sufficient to have said "if we told you to build, we're going to assume all your downstreams need to be rebuilt, and the individual downstream build tools can optimise rebuilding themselves" ? i think the latter
 
+also tests are separate modules in the sense that we need to re-run beautilytics/python-rest-server integration if either is rebuilt, not just if beautilytics is rebuilt (because the dependency is a test-time/run-time dependency)
+
+beware building an overly elaborate system here. KISS.
+
+what stuff is written about this already?
