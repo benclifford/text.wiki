@@ -24,5 +24,6 @@ beware building an overly elaborate system here. KISS.
 
 explicit goal for what I want to do is re-use existing build/packaging systems and drive those - because rich ecosystems already fairly well packaged. don't want to re-package all that stuff. and output artefacts look all different - might be a dpkg, might be a docker image ID in a local docker repo ... want a system that knows how to order these builds appropriately.
 
+describe dependency graph of 'modules'. somehow know if those modules have 'changed' (like shake does, for example).
 
 what stuff is written about this already?
