@@ -26,4 +26,14 @@ explicit goal for what I want to do is re-use existing build/packaging systems a
 
 describe dependency graph of 'modules'. somehow know if those modules have 'changed' (like shake does, for example).
 
+how do I know a module has "changed" with respect to what we already "have"?
+Database which maps:
+  from module content+dep IDs - could be git commit IDs or hash of file tree contents if we are out of git, of the current "module contents" plus the content/dep IDs for all dependencies.
+  to "module build result" - which will be polymorphic, depending on the type of the module - might be a dpkg. might be a docker image ID. might be what? `True` for if it is something that isn't "built" directly (eg python source code, or a package like `spork` that is compiled as part of a downstream build).
+ - could these be `shake` oracles?
+
+does a "deploy" look like this? it isn't "built" but when an upstream changes, the "build" action (which is 'redeploy') needs to happen...
+
+UI should be running "make" in tld (with appropriate parameters for what the end goal is - eg deploy to production)
+
 what stuff is written about this already?
