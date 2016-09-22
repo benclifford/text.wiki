@@ -1,4 +1,4 @@
-monorepo contains "lots" of stuff , for some definition of "lots" - think "I don't want to recompile my linux kernel & reboot because I have changed a typo in a doc comment in some random util"
+monorepo contains "lots" of stuff , for some definition of "lots" - think "I don't want to recompile my linux kernel & reboot because I have changed a typo in a doc comment in some random util" / only want to partially re-deploy components per commit.
 
 how to separate this?
 
