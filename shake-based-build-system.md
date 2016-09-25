@@ -11,3 +11,5 @@ creating a new workspace (eg in CI whenever there is a new branch in our CI) - c
 
 don't want to fight existing tools cache mechanisms or package build systems - we have docker, stack, pip, apt in use. to some extent, I want to know when I need to give those tools their chance to do their work, and I want to know if they actually made any changes when they ran.
 
+slight conflict: choosing what to (re)build based on what we have sitting in workdir already and file timestamps being changed (or file contents changing, as an option in shake).
+but different view is we want a more strict function from input files to output files, ignoring what's in workdir - that can be cached more globally, rather than just in workdir. stack does that. docker maybe can if we give it the right kind of inputs? (eg no symbolic labels)
