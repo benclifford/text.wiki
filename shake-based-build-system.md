@@ -9,5 +9,5 @@ can also look at making file-based artefacts for docker images (at moment, outpu
 
 creating a new workspace (eg in CI whenever there is a new branch in our CI) - can I prepopulate a cache of artefacts so that we don't have to build everything again? stack does this by having a global cache, so maybe if I can coherently make docker do that too, that would work there... shake has scope for changing dependencies and things based on what happens during a build... maybe that's useful?
 
-don't want to fight existing tools cache mechanisms or package build systems - we have docker, stack, pip, apt in use.
+don't want to fight existing tools cache mechanisms or package build systems - we have docker, stack, pip, apt in use. to some extent, I want to know when I need to give those tools their chance to do their work, and I want to know if they actually made any changes when they ran.
 
