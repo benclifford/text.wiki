@@ -1,0 +1,13 @@
+don't separate "build tools" from "build sourcecode/projects" so much.
+
+in the same way that moving source code into a mono repo can be easier to manage atomically, i am building eg dockerfiles from that same source tree and building them as part of the build process just like any other component.
+(ick slow when you change the dockerfile for one of the base images which needs a few hours of tooling recompilation: problems there are lack of our use of DAG-style packaging for a couple of expensive dependencies. but if you were going to not bothing rebuilding, you wouldn't be confident that your test was right)
+
+caching outside of `pwd`... stack and docker both cache things outside of build workspace and can sometimes detect if you give them the same input and not have to recreate the output. make use of this with shake's writeFileIfChanged so that if a dependency re-runs it doesn't necessarily cause downstreams to rebuild. (don't have a full handle on when this does/doesn't happen)
+
+can also look at making file-based artefacts for docker images (at moment, output is docker image ID, which might not always be valid - and I haven't figured out if I can do a validation of that image ID to ask "does this image ID still exist? if not we need to build again or import it from somewhere)
+
+creating a new workspace (eg in CI whenever there is a new branch in our CI) - can I prepopulate a cache of artefacts so that we don't have to build everything again? stack does this by having a global cache, so maybe if I can coherently make docker do that too, that would work there... shake has scope for changing dependencies and things based on what happens during a build... maybe that's useful?
+
+don't want to fight existing tools cache mechanisms or package build systems - we have docker, stack, pip, apt in use.
+
