@@ -18,3 +18,5 @@ If you're doing a bunch of dev on a dev branch that touches a lot of things (rat
 another invariant: each commit in history passed the test suite successfully. this fails with dev branches. useful for bisecting semi-automatically. I'd like this although I've never managed to have a project where this was required. (it can be expensive if you're making lots of commits, but a squash merge solves that)
 
 importance of "working" history: kinda don't get the point of that until you have to actually do it and experience side-branch noise. before you treat history as a "don't care, it's got a different version id" thing
+
+for each commit you're merging: would have have made this commit directly to master? are you "proud" of it?
