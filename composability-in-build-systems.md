@@ -15,3 +15,5 @@ so `make a ; make b` should produce the same artefacts as `make a b`, and it sho
 in mixed ghc/ghcjs projects packaged as .deb packages, the .deb generation (with a timestamp filename) has to happen every time, and the compression of ghcjs output code has to happen every time.
 
 shake style dependencies are a bit more composable in the sense of criteria ** above.
+
+this is also a thing to think about as a desirable property when writing rules - what happens if I run some subset R of these rules, and compare the results to multiple invocations where each invocation has some random subset of R? (not necessarily a partition - some could overlap) - especially with procedural/phony targets...
