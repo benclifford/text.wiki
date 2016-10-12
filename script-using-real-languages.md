@@ -1,0 +1,1 @@
+with variables and functions and exceptions and typechecking and config file parsers and whatever it is that your favourite language has that bash does not.
