@@ -7,6 +7,6 @@ are your modules going to be used by anything other than main application? if no
 
 if you're having to synchronously re-deploy two components because theres a version incompatibility, that might be better handled by being in one repo.
 
-code review of patches hard with submodules - you see a commit ID change, not the actual changes.
+code review of patches hard with submodules - you see a commit ID change, not the actual changes. So similar risks to copying a file from outside of version control into version control.
 
 same commentary applies to other tooling which embeds commit IDs - for example `stack` lets you put explicit versions of modules in, by giving a git repo ID and a commit ID in `stack.yaml`. This has basically the same problems as submodules.
