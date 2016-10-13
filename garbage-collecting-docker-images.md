@@ -13,4 +13,4 @@ In some projects, I've tagged important images with docker tag, and not removed 
 More recently, I've been using "local" tagging - generate an image, get its image ID, and store that in a file in your local workspace. That provides some properties like being able to have multiple workspaces, with their relevant images separately identified. compared to using "global" tag space.
 but that means I can't garbage collect based on global tags any more.
 
-related approaches for local-workspace-stuff: store a `docker save` export of the image. if we want a named image and it is not in docker already but we have the local save, restore it.
+related approaches for local-workspace-stuff: store a `docker save` export of the image. if we want a named image and it is not in docker already but we have the local save, restore it. I haven't tried this.
