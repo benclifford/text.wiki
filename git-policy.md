@@ -67,9 +67,26 @@ with the release/integration granularity.
 (using PRs and having another
 person seriously look over what you've done
 and understand what you've done
-and not be afraid to comment on it)
-- if there's stuff that isn't understandable
+and not be afraid to comment on it); 
+if there's stuff that isn't understandable
 to at least one other person, there's
 possibly something wrong there.
 
+stuff I've used elsewhere:
 
+* you cannot merge to master unless the
+actual exact git tree that you are merging
+has already been through CI:
+
+that means you
+need to have merged master into your branch
+and had it test OK.
+
+also meant we could skip CI on merge to master
+because we already had the build, prepared
+ahead of time.
+
+* passing CI was enforced by tooling - in
+a github environment, imagine that the
+merge button didn't become enabled unless
+there was a valid CI pass.
