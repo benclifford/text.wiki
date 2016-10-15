@@ -16,9 +16,20 @@ all three building enough for our production service to work out of it.
 
 Problems:
 
-* sides
+* dev
+ - scared to break other components. see ops side.
+ - awkward to make pan-repo changes, which means some stuff that
+   might be an idle one hour easy fix 6 months ago has not
+   happened.
 
 * operations side
+ - can't deploy stuff because it had got out of date. not
+   CI building whole stack on change in any repo, so dep
+   X breaking product Y wasn't discovered until someone
+   tried to build Y again to start working on it. Each
+   separate dev Y session consisted of an integration
+   period therefore.
+
 
 Step 1:
 prototype in separate repo and get basically working in CI
@@ -34,3 +45,8 @@ python devs seem a bit awakened to the idea that "things can be done
 to make their processes better" on the practical rather
 than theoretical scale.
 
+this started paying off within minutes/hours as we were able to
+now tweak the build scripts used to build the python stack without
+interfering with other stuff - we'd moved the deployment boundaries
+of what we needed to build to line up with how we version controlled
+stuff.
