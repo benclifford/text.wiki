@@ -35,7 +35,11 @@ of quality.
 
 don't rely on being able to rollback. yes some
 commits can be. but others can't - for example
-database schema changes.
+database schema changes. (deployment is an
+accumulator: you can add to it, but you can't
+necessarily subtract from it to get back to
+where you were before; distinct from being
+able to do that to the codebase)
 
 don't be committing directly to master - if you
 committed to master, that means you almost
