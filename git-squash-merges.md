@@ -20,3 +20,5 @@ another invariant: each commit in history passed the test suite successfully. th
 importance of "working" history: kinda don't get the point of that until you have to actually do it and experience side-branch noise. before you treat history as a "don't care, it's got a different version id" thing
 
 for each commit you're merging: would have have made this commit directly to master? are you "proud" of it?
+
+if you make a commit and then bugfix it in another commit, then you present to me in the future two commits, one of which you know to be broken - you make that first commit harder for me to read becaues maybe i don't realise it is broken. maybe i puzzle over why it seems broken. anyway you have wasted my time. you could have presented me with one commit that was higher quality.
