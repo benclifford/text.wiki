@@ -7,3 +7,5 @@ https://www.reddit.com/user/benclifford
 http://www.hawaga.org.uk/ben/
 
 https://en.wikipedia.org/wiki/Special:Contributions/BenjaminZClifford
+
+http://stackoverflow.com/users/269515/ben-clifford
