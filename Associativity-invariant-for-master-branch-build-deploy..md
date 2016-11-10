@@ -37,3 +37,6 @@ l ↝ r = r
 
 Given a sequence of versions, deploying a random subsequence (in order) including the final version should yield the same result as deploying any other random subsequence in order including the final version.
 
+# migration ordering
+
+Commonly people label migrations with a date, and assume migrations will be applied in date order. That works naively but doesn't in the presence of branching when the date is the date the migration was created rather than the date the migration went into production/master. Maybe a merge requirement is that migrations are not added that would appear "before" an existing migration. Although if the migrations in both branches commute, this isn't a problem. (and I've not experienced it in practice...)
