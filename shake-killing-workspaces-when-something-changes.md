@@ -15,3 +15,5 @@ so "directory state" file that tracks whether the cache directory/cache state is
 can we do this in some kind of order rather than value, so that turning on --fast doesn't cause a full rebuild?
 
 a build needing a cache requires its cache. and that cache requires the build options that might affect it. and to create that cache we can do an "rm" (and then eg a stack setup for stack, after the rm)
+
+conceptually the cache is prepared for a particular set of build options (even it is as an empty directory) - and if we need a cache that is prepared for incompatible options, we must prepare a new empty one.
