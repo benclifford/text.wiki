@@ -13,3 +13,5 @@ with ps build, don't trust it to manage its local cache right - when bower file 
 so "directory state" file that tracks whether the cache directory/cache state is compatible with the flags we are using.
 
 can we do this in some kind of order rather than value, so that turning on --fast doesn't cause a full rebuild?
+
+a build needing a cache requires its cache. and that cache requires the build options that might affect it. and to create that cache we can do an "rm" (and then eg a stack setup for stack, after the rm)
