@@ -17,3 +17,7 @@ can we do this in some kind of order rather than value, so that turning on --fas
 a build needing a cache requires its cache. and that cache requires the build options that might affect it. and to create that cache we can do an "rm" (and then eg a stack setup for stack, after the rm)
 
 conceptually the cache is prepared for a particular set of build options (even it is as an empty directory) - and if we need a cache that is prepared for incompatible options, we must prepare a new empty one.
+
+drop "corruption flag" files in - a directory is "optimisation safe" until we build it with "--fast" in which case we drop a corruption flag file into the directory. when we want to build optimised, we check for the non-existence of that corruption flag.
+
+That means we aren't checking if the "--fast"-ness has changed... we're checking something slightly different.
