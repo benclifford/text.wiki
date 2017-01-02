@@ -9,3 +9,5 @@ http://www.hawaga.org.uk/ben/
 https://en.wikipedia.org/wiki/Special:Contributions/BenjaminZClifford
 
 http://stackoverflow.com/users/269515/ben-clifford
+
+https://medium.com/@benclifford
