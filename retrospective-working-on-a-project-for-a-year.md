@@ -1,0 +1,28 @@
+transitioning from "scripts" to "applications" (traditionally i've seen people talk about scripting vs programming languages - but "production quality" applications is the RHS, i think, not "programming")
+
+exception handling: throw eagerly. catch rarely. your code wlil usually rately be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
+
+code review: do it, even if it is only gently. increases the culture of a communal code base rather than "his code / her code". github has recently got some OK stuff to get started with this - eg pull requests
+
+issues not meetings
+
+binding applications distributed over place or language: json API is ok for this at low volume. distinct from using JSON as an internal calling convention within one specific version of an app (eg compiled from exactly the same codebase, and not intended for one piece to change version separate from another)
+
+boo to pinning actively developed code by commit ID (submodules, or stack commit IDs). it's ok-ish for rarely changed external code but still icky.
+
+even when your production app is a single site/service, there are still multiple installs of it: in CI, in testing environments, in developer environments. not architecting with that in mind causes awkwardness - awkward to install, awkward to safely run,  global logging system turns out that it shouldn't be so global after all, likewise credentials that can lose you money or reputation (eg AWS keys)
+
+programming style is possibly more important than programming language: i've seen ok stuff in PHP and bad stuff in Haskell
+
+test state that will persist across version changes, not just the new version with all clean shiny state: database migrations, job queues, secret schemas (eg json or other encodings) hidding in your database
+
+database subsetting tools to help test against cut down version of real database are weak. wrote own but it's not open sourced.
+
+more mathematical theory (that sounds pretentious) of graphs of versions of data formats and how migrations can be applied. difficult to apply migrations in a fixed order in the presence of eg version control merges.
+
+cache management takes up a huge amount of time, if you let that be a very wide definition: package caching, ad-hoc implementations within applications, docker.
+
+monorepos are nice (see other comment about commit-id based sharing of code)
+
+keep as much description of build environment/tooling in version control (in executable form, such as scripts) as possible - this allows it to change along with the code that needs to change, and allows changes that would break old build by letting it happen at exactly the same time as that breaking change.
+
