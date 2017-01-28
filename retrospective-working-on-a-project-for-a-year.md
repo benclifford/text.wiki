@@ -26,3 +26,23 @@ monorepos are nice (see other comment about commit-id based sharing of code)
 
 keep as much description of build environment/tooling in version control (in executable form, such as scripts) as possible - this allows it to change along with the code that needs to change, and allows changes that would break old build by letting it happen at exactly the same time as that breaking change.
 
+realisation how little some programmers know about ops and about systems
+
+complete container isolation is generally not what is needed in almost everything i've done
+
+squash merges are nice for removing irrelevant developer history
+
+you'll end up with custom tooling of some kind. accept it.
+
+filesystem mounts as as much an API as any other API
+
+minimise the different channels of communication - eg slack and github issues (although I'm not particularly wedded to those), with slack for "non-binding" stuff
+
+people leaving with knowledge only in their heads is expensive and hard, and asking them to brain dump on their last day is a terrible thing to do.
+
+everything that might need rebuilding/regenerating should be being automatically rebuilt as a matter of course. if it isn't being tested automatically, it's broken.
+
+with few users, dev infrastructure is bigger and more important than production infrastructure.
+
+repeated build/test even though "nothing has changed" can help find things that have changed (eg external URLs going stale after 6 months)
+
