@@ -46,3 +46,4 @@ with few users, dev infrastructure is bigger and more important than production 
 
 repeated build/test even though "nothing has changed" can help find things that have changed (eg external URLs going stale after 6 months)
 
+holy shit it's hard to get people to submit coherent bug reports that aren't "IT WORKED YESTERDAY AND NOTHING HAS CHANGED"
