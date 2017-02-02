@@ -49,3 +49,5 @@ repeated build/test even though "nothing has changed" can help find things that 
 holy shit it's hard to get people to submit coherent bug reports that aren't "IT WORKED YESTERDAY AND NOTHING HAS CHANGED"
 
 sad that a bunch of useful incidental tools will disappear off radar as they're not open source licensed
+
+i have no real feel for how to do schema versioning for ad-hoc-schema stuff: JSON-in-SQL, AMQP messages in flight at upgrade, AMQP queue definitions
