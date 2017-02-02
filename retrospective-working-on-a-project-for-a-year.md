@@ -51,3 +51,5 @@ holy shit it's hard to get people to submit coherent bug reports that aren't "IT
 sad that a bunch of useful incidental tools will disappear off radar as they're not open source licensed
 
 i have no real feel for how to do schema versioning for ad-hoc-schema stuff: JSON-in-SQL, AMQP messages in flight at upgrade, AMQP queue definitions
+
+Silent discards of bad data rather than (eg) an exception are so so tempting. this also means code paths that don't have a final default case/ chain of if statements that don't have an "impossible" `else` at the end, so code runs without any case matching. Printing a message to console counts as a silent discard because you don't know if anyone is watching the console.
