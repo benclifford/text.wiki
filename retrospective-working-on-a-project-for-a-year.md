@@ -1,6 +1,6 @@
 transitioning from "scripts" to "applications" (traditionally i've seen people talk about scripting vs programming languages - but "production quality" applications is a better description for the RHS, i think, not "programming")
 
-exception handling: throw eagerly. catch rarely. your code wlil usually rately be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
+exception handling: throw eagerly. catch rarely. your (library-like) code will rarely be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
 
 code review: do it, even if it is only gently. increases the culture of a communal code base rather than "his code / her code". github has recently got some OK stuff to get started with this - eg pull requests
 
