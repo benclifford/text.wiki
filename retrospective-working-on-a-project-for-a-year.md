@@ -1,4 +1,4 @@
-transitioning from "scripts" to "applications" (traditionally i've seen people talk about scripting vs programming languages - but "production quality" applications is the RHS, i think, not "programming")
+transitioning from "scripts" to "applications" (traditionally i've seen people talk about scripting vs programming languages - but "production quality" applications is a better description for the RHS, i think, not "programming")
 
 exception handling: throw eagerly. catch rarely. your code wlil usually rately be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
 
