@@ -1,3 +1,5 @@
+(but also an accumulation of thoughts from previous projects)
+
 transitioning from "scripts" to "applications" (traditionally i've seen people talk about scripting vs programming languages - but "production quality" applications is a better description for the RHS, i think, not "programming")
 
 exception handling: throw eagerly. catch rarely. your (library-like) code will rarely be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
@@ -63,3 +65,5 @@ I like being a tool builder for local developers/users - there is an incredibly 
 code review is made harder by you making irrelevant tidyups. much harder if you have a tool (like an editor) that is making irrelevant tidyups automatically. make the tidyups in a tidyup commit.
 
 working 9-5 is ridiculous waste of my time
+
+people are so so bad at documenting APIs: both in written form and in "here's a sandbox that behaves 'exactly the same'"
