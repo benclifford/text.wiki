@@ -20,7 +20,7 @@ database subsetting tools to help test against cut down version of real database
 
 more mathematical theory (that sounds pretentious) of graphs of versions of data formats and how migrations can be applied. difficult to apply migrations in a fixed order in the presence of eg version control merges.
 
-cache management takes up a huge amount of time, if you let that be a very wide definition: package caching, ad-hoc implementations within applications, docker.
+cache management takes up a huge amount of time, if you let that be a very wide definition: package caching, ad-hoc implementations within applications, docker, build systems not realising an object file needs rebuilding. really need a manual "destroy all the cache" button to work around those bugs.
 
 monorepos are nice (see other comment about commit-id based sharing of code)
 
