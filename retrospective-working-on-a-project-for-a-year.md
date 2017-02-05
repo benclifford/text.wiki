@@ -67,3 +67,5 @@ code review is made harder by you making irrelevant tidyups. much harder if you 
 working 9-5 is ridiculous waste of my time, and bad for my health (less exercise, less social interactivity, worse diet - less time to cook)
 
 people are so so bad at documenting APIs: both in written form and in "here's a sandbox that behaves 'exactly the same'"
+
+it's hard to justify (even to self) to put a lot of effort into rewriting/rearranging code that barely works ok already.
