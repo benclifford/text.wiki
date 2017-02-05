@@ -58,4 +58,4 @@ I like being a tool builder for local developers/users - there is an incredibly 
 
 code review is made harder by you making irrelevant tidyups. much harder if you have a tool (like an editor) that is making irrelevant tidyups automatically. make the tidyups in a tidyup commit.
 
-working 9-5 is ridiculous waste of time
+working 9-5 is ridiculous waste of my time
