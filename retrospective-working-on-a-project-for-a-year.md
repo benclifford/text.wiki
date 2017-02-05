@@ -28,7 +28,11 @@ keep as much description of build environment/tooling in version control (in exe
 
 realisation how little some programmers know about ops and about systems
 
-complete container isolation is generally not what is needed in almost everything i've done
+complete container isolation is generally not what is needed in almost everything i've done. poor design/handling of how that isolation should not happen is frustrating.
+
+containerisation for different software stacks is something I find very powerful.
+
+NFS/workstation model from decades ago is a nice way to reason about separating container stuff - shared homedir, a few shared global dirs, nothing else shared, if something is shared then it should be at the same path in all hosts/containers.
 
 squash merges are nice for removing irrelevant developer history
 
