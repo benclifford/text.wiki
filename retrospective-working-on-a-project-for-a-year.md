@@ -69,3 +69,5 @@ working 9-5 is ridiculous waste of my time, and bad for my health (less exercise
 people are so so bad at documenting APIs: both in written form and in "here's a sandbox that behaves 'exactly the same'"
 
 it's hard to justify (even to self) to put a lot of effort into rewriting/rearranging code that barely works ok already.
+
+if you aren't rebuilding/redeploying stuff very regularly it rots rapidly, even though "nothing changed".
