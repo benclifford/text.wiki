@@ -71,3 +71,5 @@ people are so so bad at documenting APIs: both in written form and in "here's a 
 it's hard to justify (even to self) to put a lot of effort into rewriting/rearranging code that barely works ok already.
 
 if you aren't rebuilding/redeploying stuff very regularly it rots rapidly, even though "nothing changed".
+
+people don't like having their servers rebooted. even if it is to see if the servers will reboot.
