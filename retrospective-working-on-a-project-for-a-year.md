@@ -10,7 +10,7 @@ issues not meetings - especially in distributed timezone team
 
 binding applications distributed over place or language: json API is ok for this at low volume. distinct from using JSON as an internal calling convention within one specific version of an app (eg compiled from exactly the same codebase, and not intended for one piece to change version separate from another)
 
-boo to pinning actively developed code by commit ID (submodules, or stack commit IDs). it's ok-ish for rarely changed external code but still icky.
+boo to pinning actively developed code by commit ID (submodules, or stack commit IDs). it's ok-ish for rarely changed external code but still icky. get this stuff in a monorepo. (unless you're genuinely intending to feed changes back out)
 
 even when your production app is a single site/service, there are still multiple installs of it: in build/deploy system, in testing environments, in developer environments. not architecting with that in mind causes awkwardness - awkward to install, awkward to safely run,  global logging system turns out that it shouldn't be so global after all, likewise credentials that can lose you money or reputation (eg AWS keys)
 
@@ -24,7 +24,7 @@ more mathematical theory (that sounds pretentious) of graphs of versions of data
 
 cache management takes up a huge amount of time, if you let that be a very wide definition: package caching, ad-hoc implementations within applications, docker, build systems not realising an object file needs rebuilding. really need a manual "destroy all the cache" button to work around those bugs.
 
-monorepos are nice (see other comment about commit-id based sharing of code)
+monorepos are nice (see other comment about commit-id based sharing of code). having moved from many repos to two, dealing with cross-repo changes is jarring.
 
 keep as much description of build environment/tooling in version control (in executable form, such as scripts) as possible - this allows it to change along with the code that needs to change, and allows changes that would break old build by letting it happen at exactly the same time as that breaking change.
 
@@ -73,3 +73,5 @@ it's hard to justify (even to self) to put a lot of effort into rewriting/rearra
 if you aren't rebuilding/redeploying stuff very regularly it rots rapidly, even though "nothing changed".
 
 people don't like having their servers rebooted. even if it is to see if the servers will reboot.
+
+i really like being able to install new software on developer workstations and CI, through version controlled container descriptions. i really like being able to have those descriptions branched with the rest of the software (in monorepo) and have build tool manage that (so you don't have to build an environment distinct from building the software)
