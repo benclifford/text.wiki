@@ -6,7 +6,7 @@ exception handling: throw eagerly. catch rarely. your (library-like) code will r
 
 code review: do it, even if it is only gently. increases the culture of a communal code base rather than "his code / her code". github has recently got some OK stuff to get started with this - eg pull requests
 
-issues not meetings - especially in distributed timezone team
+issues not meetings - especially in distributed timezone team. especially because your team probably doesn't have anyone qualified to chair a meeting.
 
 binding applications distributed over place or language: json API is ok for this at low volume. distinct from using JSON as an internal calling convention within one specific version of an app (eg compiled from exactly the same codebase, and not intended for one piece to change version separate from another)
 
