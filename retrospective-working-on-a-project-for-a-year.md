@@ -72,6 +72,6 @@ it's hard to justify (even to self) to put a lot of effort into rewriting/rearra
 
 if you aren't rebuilding/redeploying stuff very regularly it rots rapidly, even though "nothing changed".
 
-people don't like having their servers rebooted. even if it is to see if the servers will reboot.
+people don't like having their servers rebooted. even if it is to see if the servers will reboot successfully. misplaced desire for uptime that will result in less uptime in the long term.
 
 i really like being able to install new software on developer workstations and CI, through version controlled container descriptions. i really like being able to have those descriptions branched with the rest of the software (in monorepo) and have build tool manage that (so you don't have to build an environment distinct from building the software)
