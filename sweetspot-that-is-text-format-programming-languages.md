@@ -8,4 +8,6 @@ complicated ideas in programmers head - written-down/drawn form possibly not goi
 
 non-interactive visual stuff, for example, might fit in a 2d UI but how do you present interactive/changing behaviour?
 
+when people write text-like stuff but use lambda symbols etc that aren't immediately available on a regular keyboard - this violates the rule about being able to type what you see (there's a reason I wrote "lambda" there rather than λ which took me 20 seconds to go find in google)
+
 this might not be the *only* sweetspot, but it is *a* sweetspot
