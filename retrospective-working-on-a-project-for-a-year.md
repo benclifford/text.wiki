@@ -75,3 +75,5 @@ if you aren't rebuilding/redeploying stuff very regularly it rots rapidly, even 
 people don't like having their servers rebooted. even if it is to see if the servers will reboot successfully. misplaced desire for uptime that will result in less uptime in the long term.
 
 i really like being able to install new software on developer workstations and CI, through version controlled container descriptions. i really like being able to have those descriptions branched with the rest of the software (in monorepo) and have build tool manage that (so you don't have to build an environment distinct from building the software)
+
+SQL databases are great. Whatever your complaint about them, it is likely to manifest in a different way with whatever you use instead.
