@@ -62,6 +62,8 @@ Silent discards of bad data rather than (eg) an exception are so so tempting. th
 
 I like being a tool builder for local developers/users - there is an incredibly fast turn around and very high user interactivity (seconds rather than weeks) compared with external users who are using the end product, and I have a much better understanding of their problem domain than I do with external users.
 
+it's sad when that tooling isn't open sourced and so gets consigned to history when you leave.
+
 code review is made harder by you making irrelevant tidyups. much harder if you have a tool (like an editor) that is making irrelevant tidyups automatically. make the tidyups in a tidyup commit.
 
 working 9-5 is ridiculous waste of my time, and bad for my health (less exercise, less social interactivity, worse diet - less time to cook)
