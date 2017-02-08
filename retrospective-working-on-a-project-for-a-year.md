@@ -14,7 +14,7 @@ boo to pinning actively developed code by commit ID (submodules, or stack commit
 
 even when your production app is a single site/service, there are still multiple installs of it: in build/deploy system, in testing environments, in developer environments. not architecting with that in mind causes awkwardness - awkward to install, awkward to safely run,  global logging system turns out that it shouldn't be so global after all, likewise credentials that can lose you money or reputation (eg AWS keys)
 
-programming style is possibly more important than programming language: i've seen ok stuff in PHP and bad stuff in Haskell
+programming style is possibly more important than programming language: i've seen ok stuff in PHP and bad stuff in Haskell. dangerous haskell slide of "it compiles so it must work"
 
 test state that will persist across version changes, not just the new version with all clean shiny state: database migrations, job queues, secret schemas (eg json or other encodings) hidding in your database
 
