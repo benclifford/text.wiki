@@ -93,3 +93,5 @@ while docker is cool for making images, I think there is value in more tradition
 single signon usually feels worth the effort if your userbase already has the right accounts (eg github for developers, a google apps domain account for most staff)
 
 why do I always get suckered into looking after systems? (i know why)
+
+stopping devs from throwing stuff over the wall: this doesn't have to be a hostile exercise. 
