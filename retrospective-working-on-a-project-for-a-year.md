@@ -81,3 +81,7 @@ i really like being able to install new software on developer workstations and C
 SQL databases are great. Whatever your complaint about them, it is likely to manifest in a different way with whatever you use instead.
 
 lots of my job seems to alternative between "developer mode" and "support mode" - lots of writing about developer-mode stuff (for example, the "maker schedule") but i see a lot less about support mode, where I'm providing additional knowledge on demand for someone else who is maybe on maker schedule. Lots of rapid paging in and out of other peoples projects.
+
+there's some set of tooling that thinks it is cool to output ansi control codes to change colours in output even when you're logging to a file - i don't really remember that happening a long time ago (maybe because the only things that used to do it were interactive apps that you'd not run directed to a log?)
+
+if you are putting a cache in your build tool, please make a button that deletes the cache that can be pushed by the user. no matter how correct you think you are in your cache implementation.
