@@ -87,3 +87,5 @@ there's some set of tooling that thinks it is cool to output ansi control codes 
 if you are putting a cache in your build tool, please make a button that deletes the cache that can be pushed by the user. no matter how correct you think you are in your cache implementation.
 
 there's more of a gradual change between "your code compiled" and "the tools needed for your code to build on" than a binary "pre-reqs" / "not pre-reqs" separation: at one end things like stable gcc-style compilers that don't change / don't need to change much, at the other end your code, but in the middle things like library stacks that change every few weeks and are specified as part of "your code" (eg in *.cabal or requirements.txt). having everything from very low down in the stack controlled by one build system makes managing this easier.
+
+while docker is cool for making images, I think there is value in more traditional packaging tools on top of that - for example, docker images are "linear" and doing naive build X, build Y, build Z incurs additional rebuild expense if (for example) Y doesn't depend on X, but X is changed/rebuilt causing Y to rebuild.
