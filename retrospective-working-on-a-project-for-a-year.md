@@ -95,3 +95,5 @@ single signon usually feels worth the effort if your userbase already has the ri
 why do I always get suckered into looking after systems? (i know why)
 
 stopping devs from throwing stuff over the wall: this doesn't have to be a hostile exercise. 
+
+dockers garbage collection story sucks
