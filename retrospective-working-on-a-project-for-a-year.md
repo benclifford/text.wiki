@@ -79,3 +79,5 @@ people don't like having their servers rebooted. even if it is to see if the ser
 i really like being able to install new software on developer workstations and CI, through version controlled container descriptions. i really like being able to have those descriptions branched with the rest of the software (in monorepo) and have build tool manage that (so you don't have to build an environment distinct from building the software)
 
 SQL databases are great. Whatever your complaint about them, it is likely to manifest in a different way with whatever you use instead.
+
+lots of my job seems to alternative between "developer mode" and "support mode" - lots of writing about developer-mode stuff (for example, the "maker schedule") but i see a lot less about support mode, where I'm providing additional knowledge on demand for someone else who is maybe on maker schedule.
