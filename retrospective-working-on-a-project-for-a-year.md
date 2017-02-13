@@ -91,3 +91,5 @@ there's more of a gradual change between "your code compiled" and "the tools nee
 while docker is cool for making images, I think there is value in more traditional packaging tools on top of that - for example, docker images are "linear" and doing naive build X, build Y, build Z incurs additional rebuild expense if (for example) Y doesn't depend on X, but X is changed/rebuilt causing Y to rebuild. (on the plus side, just being able to stick whatever wacky sequence of unix install comands someone came up with for their project is great)
 
 single signon usually feels worth the effort if your userbase already has the right accounts (eg github for developers, a google apps domain account for most staff)
+
+why do I always get suckered into looking after systems? (i know why)
