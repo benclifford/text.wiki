@@ -105,3 +105,7 @@ avoid using docker image tags - namespace scoping is wrong for a lot of what I d
 `docker build` not allowing filesystem mounts for build caches is frustrating, especially when the build process is attached to the biggest cesspool of unversioned/uncontrolled state in the world: the internet. I've worked around this by avoiding `docker build` and `Dockerfile`
 
 what a lot of dependency wrangling. and of dependency-liveness-laundering between at least 4 different build tools (stack, 2x shake, Make)
+
+build system term: convergence -- does anyone else use this? (in the sense of if I run `make` a large number of times it eventually stops rebuilding things)
+
+build system "certification files" - I only really thought about this recently, but they can be done even in `make`. Not sure why I haven't come across the idea before.
