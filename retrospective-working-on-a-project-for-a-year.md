@@ -103,3 +103,5 @@ on this project more than any other, i've been in a "patch the sourcecode of som
 avoid using docker image tags - namespace scoping is wrong for a lot of what I do (branching, multiuser)
 
 `docker build` not allowing filesystem mounts for build caches is frustrating, especially when the build process is attached to the biggest cesspool of unversioned/uncontrolled state in the world: the internet. I've worked around this by avoiding `docker build` and `Dockerfile`
+
+what a lot of dependency wrangling. and of dependency-liveness-laundering between at least 4 different build tools (stack, 2x shake, Make)
