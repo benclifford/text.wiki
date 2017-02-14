@@ -97,3 +97,5 @@ why do I always get suckered into looking after systems? (i know why)
 stopping devs from throwing stuff over the wall: this doesn't have to be a hostile exercise. 
 
 dockers garbage collection story sucks
+
+on this project more than any other, i've been in a "patch the sourcecode of some piece of your stack" mode more than in previous ones. I haven't done it a huge amount, but more than previously. Having infrastructure in place to support that (buildosaurus/docker/stack) has been useful
