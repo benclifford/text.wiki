@@ -100,4 +100,6 @@ dockers garbage collection story sucks
 
 on this project more than any other, i've been in a "patch the sourcecode of some piece of your stack" mode more than in previous ones. I haven't done it a huge amount, but more than previously. Having infrastructure in place to support that (buildosaurus/docker/stack) has been useful
 
-avoid using docker image tags
+avoid using docker image tags - namespace scoping is wrong for a lot of what I do (branching, multiuser)
+
+docker build not allowing filesystem mounts for build caches is frustrating, especially when the build process is attached to the biggest cesspool of unversioned/uncontrolled state in the world: the internet
