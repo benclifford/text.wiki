@@ -109,3 +109,5 @@ what a lot of dependency wrangling. and of dependency-liveness-laundering betwee
 build system term: convergence -- does anyone else use this? (in the sense of if I run `make` a large number of times it eventually stops rebuilding things)
 
 build system "[witness certificates](test-witnesses-certificates)" - I only really thought about this recently, but they can be done even in `make`. Not sure why I haven't come across the idea before.
+
+making shell quoting work right, especially in the presence of things like `docker run` or `ssh` or `sudo` which are running a piece of command in different environments. UGH.
