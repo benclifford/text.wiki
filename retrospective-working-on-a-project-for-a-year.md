@@ -108,4 +108,4 @@ what a lot of dependency wrangling. and of dependency-liveness-laundering betwee
 
 build system term: convergence -- does anyone else use this? (in the sense of if I run `make` a large number of times it eventually stops rebuilding things)
 
-build system "certification files" - I only really thought about this recently, but they can be done even in `make`. Not sure why I haven't come across the idea before.
+build system "[witness certificates](test-witnesses-certificates)" - I only really thought about this recently, but they can be done even in `make`. Not sure why I haven't come across the idea before.
