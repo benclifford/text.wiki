@@ -16,7 +16,7 @@ even when your production app is a single site/service, there are still multiple
 
 programming style is possibly more important than programming language: i've seen ok stuff in PHP and bad stuff in Haskell. dangerous haskell slide of "it compiles so it must work"
 
-test state that will persist across version changes, not just the new version with all clean shiny state: database migrations, job queues, secret schemas (eg json or other encodings) hidding in your database
+test state that will persist across version changes, not just the new version with all clean shiny state: database migrations, job queues, secret schemas (eg json or other encodings) hiding in your database
 
 database subsetting tools to help test against cut down version of real database are weak. wrote own but it's not open sourced.
 
