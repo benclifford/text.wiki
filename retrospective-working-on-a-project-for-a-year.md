@@ -4,7 +4,7 @@ transitioning from "scripts" to "applications" (traditionally i've seen people t
 
 exception handling: throw eagerly. catch rarely. your (library-like) code will rarely be in a position to know what the right thing to do with an error is, so all you can do is propagate it - for example, are you being used inside a command line tool, a periodic unattended task, a user-facing HTTP request?
 
-code review: do it, even if it is only gently. increases the culture of a communal code base rather than "his code / her code". github has recently got some OK stuff to get started with this - eg pull requests. culturally it needs to be ok to reject/question stuff rather than a token "I briefly looked at this, and looks good to me"
+code review: do it, even if it is only gently. increases the culture of a communal code base rather than "his code / her code". github has recently got some OK stuff to get started with this - eg pull requests. culturally it needs to be ok to reject/question stuff rather than a token "I briefly looked at this, and looks good to me". awkward in a small team working on different things to find someone to review, but that will present awkwardnesses elsewhere too such as when the committer leaves.
 
 issues not meetings - especially in distributed timezone team. especially because your team probably doesn't have anyone qualified to chair a meeting.
 
