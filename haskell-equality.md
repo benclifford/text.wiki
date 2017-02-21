@@ -1,0 +1,66 @@
+haskell equality talk/blog post/presentation notes
+
+think equality usually think `==`
+
+`==` is just a function - it might not terminate.
+for example, `[1..] == [1..]`
+even though the reflexive law lets us say true
+on paper. even if we say
+  `let x = [1..] in x == x`
+it still doesn't terminate.
+
+`Eq` / `==` not always defined. Different way we
+can do soemthing equality like is if we have access
+to datatype constructors: we can pattern match
+in a case against the constructores. That is different
+than `==` equality. - structural equality. it also
+reveals information to the type checker that ==
+(or other predicate functions) do not - used in GADTs
+
+`==` is a *relation* - for this purpose, a function
+a -> a -> Bool  -- `True` if lhs and rhs are `related`
+`False` if not. No specific meaning of what being
+related means.
+
+`Eq` (should be) transivite, reflexive, symmetric
+
+reflexitiy - most subtle of the three. need for
+things like `lookup`, caches
+
+`deriving Eq` gives structural equality. but
+manual definitions might not.
+
+floats:
+
+nan /= nan (not structural)
+
+sometimes to deal with rounding we make an "is almost"
+relation - it isn't transitive though - can prove
+x == y for any two x,y if we assume it is (by baby-stepping)
+from x to y.
+
+another property commonly assumed: substitution:
+x == y => f x == f y
+(again this is a subtle one...)
+
+floating point example: 
+-0 == 0, but 1/(-0) /-= 1/0
+
+unicode example might be normalised string equality, but
+byte representation length
+
+more general notion of equivalence relations to deal with
+different notions of equality and sameness - note `groupBy`
+and related functions which take a different equivalence
+relation rather than using `==`. That relation still has
+to behave correctly for things to make sense.
+
+unicode strings: normalisation to a form and then use
+someone elses equality (byte string equality) to determine
+more abstract equality. probs can stick a nice
+diagram in there...
+
+
+`>`, `isPrefixOf` are examples of relations that are
+not equalities (and are (partial) orders?)
+
