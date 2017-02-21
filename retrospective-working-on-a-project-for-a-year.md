@@ -112,6 +112,6 @@ build system "[witness certificates](test-witnesses-certificates)" - I only real
 
 making shell quoting work right, especially in the presence of things like `docker run` or `ssh` or `sudo` which are running a piece of command in different environments. UGH.
 
-understanding who and where to report errors (and warnings) isn't well understood - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit.
+understanding who and where to report errors (and warnings) isn't well understood - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit. there's an Old New Thing about putting things in the notification bar that is a bit relevant, and some stuff I read ages ago from Google.
 
 having a decent desk/chair is good.
