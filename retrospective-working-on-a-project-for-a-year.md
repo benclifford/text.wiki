@@ -111,3 +111,5 @@ build system term: convergence -- does anyone else use this? (in the sense of if
 build system "[witness certificates](test-witnesses-certificates)" - I only really thought about this recently, but they can be done even in `make`. Not sure why I haven't come across the idea before.
 
 making shell quoting work right, especially in the presence of things like `docker run` or `ssh` or `sudo` which are running a piece of command in different environments. UGH.
+
+understanding who and where to report errors (and warnings) isn't well understood - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit.
