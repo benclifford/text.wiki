@@ -64,3 +64,15 @@ diagram in there...
 `>`, `isPrefixOf` are examples of relations that are
 not equalities (and are (partial) orders?)
 
+
+`== :: () -> () -> Bool` you might think could be defined as constantly
+true, but that ignores the presence of bottom. We need to force both
+sides to succeed , by pattern matching
+
+() == () = True
+
+rather than
+
+_ == _ = True
+
+
