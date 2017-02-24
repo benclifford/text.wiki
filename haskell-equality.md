@@ -1,5 +1,7 @@
 haskell equality talk/blog post/presentation notes
 
+present this in a live-ghci style?
+
 think equality usually think `==`
 
 `==` is just a function - it might not terminate.
@@ -75,4 +77,7 @@ rather than
 
 _ == _ = True
 
+
+newtype wrappers to change Eq definition
+- so we can pick which equivalence relation to use
 
