@@ -60,6 +60,8 @@ i have no real feel for how to do schema versioning for ad-hoc-schema stuff: JSO
 
 Silent discards of bad data rather than (eg) an exception are so so tempting. this also means code paths that don't have a final default case/ chain of if statements that don't have an "impossible" `else` at the end, so code runs without any case matching. Printing a message to console counts as a silent discard because you don't know if anyone is watching the console.
 
+"Printing to console and succeeding" also applies to "warnings" from compilers and other build tools -- case in point is stack/cabal pointing out a file is missing from some dependency list, and that it found it automatically and built succcessfully. that's fine, but it means it won't perform a rebuild if that file changes (because it isn't in the dependency list), and that will lead to weird cache/rebuild problems one day that will be solved by a mysterious "clear build cache" click. that should have been an error, at least for committing to trunk, not a warning. - maybe from the mindset that build/packaging is a second class citizen?
+
 I like being a tool builder for local developers/users - there is an incredibly fast turn around and very high user interactivity (seconds rather than weeks) compared with external users who are using the end product, and I have a much better understanding of their problem domain than I do with external users.
 
 it's sad when that tooling isn't open sourced and so gets consigned to history when you leave.
