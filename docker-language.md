@@ -46,3 +46,16 @@ non-deterministic.
 
 workaround: run those commands as a docker run / docker image snapshot
 
+* out of tree dockerfiles / machine generated docker files
+
+though this is perhaps a side-effect of working around the stuff
+above?
+
+workaround: generate into tree. run docker. delete.
+
+main problem with generating into tree and not deleting is your
+tree is now dirty.
+
+more generally, build environment is very much a "package this
+subtree off and send it over" style, which gives certain
+constraints.
