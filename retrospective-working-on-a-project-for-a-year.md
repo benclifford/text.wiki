@@ -115,3 +115,5 @@ making shell quoting work right, especially in the presence of things like `dock
 understanding who and where to report errors (and warnings) isn't well understood - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit. there's an Old New Thing about putting things in the notification bar that is a bit relevant, and some stuff I read ages ago from Google.
 
 having a decent desk/chair is good.
+
+terrible is the temptation to "just manually edit your supposedly-automatically-configured" environment. if it isn't automatically healed right away to force proper use of the config system, it'll come back to bite you later.
