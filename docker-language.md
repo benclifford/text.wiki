@@ -19,9 +19,19 @@ current workaround: in haskell, build image with A/ pwd,
 
 * cache invalidation
 
-workarounds: explicit token in ENV / ADD a force file
+workarounds: 
+ - explicit token in ENV / ADD a force file,
+and code to figure it out.
 
-what have I scoped rebuilds around previously?
+ - explicitly named intermediate steps (eg.
+   component.requirements build depending on the
+   requirements.txt file)
+   - docker does this already but I've been in
+     situations where I have wanted things done
+     a bit differently (eg using a shared wheel
+     directory, or getting access to the requirements
+     install image without the end component
+     installed)
 
 * local tags / local naming
 
