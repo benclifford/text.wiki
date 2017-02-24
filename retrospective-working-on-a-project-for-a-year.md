@@ -121,3 +121,6 @@ having a decent desk/chair is good.
 terrible is the temptation to "just manually edit your supposedly-automatically-configured" environment. if it isn't automatically healed right away to force proper use of the config system, it'll come back to bite you later.
 
 keeping your secrets in version control is not only a security problem, but also an architectural one in so much as you possibly haven't really been thinking about how this stuff will work when deployed elsewhere (which it will be, like it or not) - it's the "one deployment" fallacy(?)
+
+`error "haha"` still fills me with rage
+
