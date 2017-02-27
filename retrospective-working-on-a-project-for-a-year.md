@@ -125,3 +125,6 @@ keeping your secrets in version control is not only a security problem, but also
 `error "haha"` still fills me with rage
 
 always run bash scripts as `set -e`. (ties in with other notes about exception handling and not just logging errors)
+
+postgres is amazing - I am even more convinced than before that you almost definitely should not be using a non-mature non-sql approach.
+
