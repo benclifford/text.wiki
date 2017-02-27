@@ -129,3 +129,6 @@ always run bash scripts as `set -e`. (ties in with other notes about exception h
 postgres is amazing - I am even more convinced than before that you almost definitely should not be using a non-mature non-sql approach.
 
 I quite like jenkins as a glorified cron with a UI, when the cron jobs are exposed to informal non-systems people
+
+jury is still out on template haskell (vs other ways to declare haskell-compatible code)
+
