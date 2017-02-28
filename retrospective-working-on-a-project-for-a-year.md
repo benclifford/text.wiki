@@ -132,3 +132,7 @@ I quite like jenkins as a glorified cron with a UI, when the cron jobs are expos
 
 jury is still out on template haskell (vs other ways to declare haskell-compatible code)
 
+even facebook can't make API sandboxes that are acceptable to me (i.e
+behave sufficiently like the real thing to make me confident in
+using them)
+
