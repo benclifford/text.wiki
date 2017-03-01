@@ -39,7 +39,15 @@ nan /= nan (not structural)
 sometimes to deal with rounding we make an "is almost"
 relation - it isn't transitive though - can prove
 x == y for any two x,y if we assume it is (by baby-stepping)
-from x to y.
+from x to y. -- this isn't a "floating point" "problem", it's
+dealing with the fact that computations aren't "exact". with
+infinite precision maybe sometimes you'd still have this
+problem.
+
+different "is almost" rule that *is* equivalence relation
+(and so transitive) - round to 2 d.p. and compare rounded
+figure. (eg round money to nearest currency unit) - but
+1.999998 is no longer `almost` 2.000001
 
 another property commonly assumed: substitution:
 x == y => f x == f y
