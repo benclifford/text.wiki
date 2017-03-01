@@ -9,7 +9,9 @@ for example, `[1..] == [1..]`
 even though the reflexive law lets us say true
 on paper. even if we say
   `let x = [1..] in x == x`
-it still doesn't terminate.
+it still doesn't terminate. That's also relevant if
+you want to represent numbers as possibly infinite
+sequences of values (eg real numbers)
 
 `Eq` / `==` not always defined. Different way we
 can do soemthing equality like is if we have access
