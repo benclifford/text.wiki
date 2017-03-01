@@ -70,7 +70,7 @@ code review is made harder by you making irrelevant tidyups. much harder if you 
 
 working 9-5 is ridiculous waste of my time, and bad for my health (less exercise, less social interactivity, worse diet - less time to cook)
 
-people are so so bad at documenting APIs: both in written form and in "here's a sandbox that behaves 'exactly the same'"
+people are so so bad at documenting APIs: both in written form and in "here's a sandbox that behaves 'exactly the same'" that doesn't.
 
 it's hard to justify (even to self) to put a lot of effort into rewriting/rearranging code that barely works ok already.
 
@@ -134,5 +134,12 @@ jury is still out on template haskell (vs other ways to declare haskell-compatib
 
 even facebook can't make API sandboxes that are acceptable to me (i.e
 behave sufficiently like the real thing to make me confident in
-using them)
+using them) - this makes automated testing of stuff harder (eg we test
+against live API which can leave test detritus in the production account
+and risks spending real money)
 
+"let's put this into production and see what breaks" is
+horrible - partly a symptom of having insufficient component tests
+that can run separately from the production system. (eg in one case,
+unable to test that some json->data structure deserialisation worked
+except when it was parsed by a production cron job...)
