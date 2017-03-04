@@ -1,6 +1,9 @@
 haskell equality talk/blog post/presentation notes
 
-present this in a live-ghci style?
+present this in a live-ghci style. talk about equality
+/ equivalence relations as taught in a 1st year discrete
+maths course, but with hands on haskell examples, and
+in the language of haskell.
 
 think equality usually think `==`
 
@@ -26,10 +29,11 @@ a -> a -> Bool  -- `True` if lhs and rhs are `related`
 `False` if not. No specific meaning of what being
 related means.
 
-`Eq` (should be) transivite, reflexive, symmetric
+`Eq` (should be) transitive, reflexive, symmetric
 
-reflexitiy - most subtle of the three. need for
-things like `lookup`, caches
+reflexivity - most subtle of the three. need for
+things like `lookup`, caches - demonstrate broken
+cache implementation.
 
 `deriving Eq` gives structural equality. but
 manual definitions might not.
@@ -91,3 +95,12 @@ _ == _ = True
 newtype wrappers to change Eq definition
 - so we can pick which equivalence relation to use
 
+
+
+http://reedbeta.com/blog/programmers-intro-to-unicode/ has:
+"For example, the Vietnamese letter “ệ” can be expressed in five different ways:"
+(which should be able to be compared in normal form)
+
+
+we have to "compute" equality when using ==, and that computaiton might
+not terminate.

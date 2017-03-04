@@ -143,3 +143,21 @@ horrible - partly a symptom of having insufficient component tests
 that can run separately from the production system. (eg in one case,
 unable to test that some json->data structure deserialisation worked
 except when it was parsed by a production cron job...)
+
+runtime environments that don't have some kind of context stack
+trace suck. (not necessarily a "stack trace" in the traditional
+sense of the word - because eg might be lazy functional stuff,
+or there might be other context that isn't conveyed by
+source code line numbers, like parameters...) - see NDCs in
+Java
+  -- for example, where does this error happen?
+ `could not parse Facebook's response as a JSON value (when expecting a Int, encountered String instead)`
+  -- deep inside some nested JSON... but where?
+
+what's the best way to test against external APIs? cron scheduled
+runs of master test, where a successful test now doesn't
+inhibit a successful test next time?
+
+easy access to source code of entire stack is pretty compelling to me - "if only I could add/fix a debug statement at this deep point in the stack". mechanisms in place to allow you to do that, rather than compel a long build. understand how to check out a git repo of the same version that you were using in some other distribution and how to get it in stack in place of automatic one. that will be different depending on the particular packaging check. in haskell "wrap and rethrow" combinators seem nice? (not just adding source location which could be done automatically)
+
+
