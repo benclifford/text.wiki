@@ -160,4 +160,5 @@ inhibit a successful test next time?
 
 easy access to source code of entire stack is pretty compelling to me - "if only I could add/fix a debug statement at this deep point in the stack". mechanisms in place to allow you to do that, rather than compel a long build. understand how to check out a git repo of the same version that you were using in some other distribution and how to get it in stack in place of automatic one. that will be different depending on the particular packaging check. in haskell "wrap and rethrow" combinators seem nice? (not just adding source location which could be done automatically)
 
+docker is good for "ad hoc" install of code using whatever build/install mechanism you want; at the cost of that build being less reusable in different environments (only as a root for another docker build in linear fashion) - compared to apt or wheels which can be "build" and then "installed" quickly in more arbitrary combinations.
 
