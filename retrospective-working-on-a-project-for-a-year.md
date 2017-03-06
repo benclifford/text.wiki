@@ -167,3 +167,6 @@ gradual typing - did this with mypy on a python codebase. was perhaps more inter
 transactions vs connection sharing (esp. multithreading) - non-composability that surprised me and seemed to need some explaining and reasoning, although it seems obvious in hindsight and I'm not sure why I didn't know this as a fact already
 
 three(?) different ways of merging stuff into a monorepo, each with upsides and downsides.
+
+office LANs where you can't get to your workstation easily from elsewhere on the internet are ridiculous (that doesn't mean you shouldn't have a firewall...) and a big impediment to me being able to move between (eg) home and office and keep working
+
