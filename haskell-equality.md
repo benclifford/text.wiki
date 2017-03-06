@@ -36,7 +36,8 @@ things like `lookup`, caches - demonstrate broken
 cache implementation.
 
 `deriving Eq` gives structural equality. but
-manual definitions might not.
+manual definitions might not. (define structural
+equality)
 
 floats:
 
@@ -104,3 +105,8 @@ http://reedbeta.com/blog/programmers-intro-to-unicode/ has:
 
 we have to "compute" equality when using ==, and that computaiton might
 not terminate.
+
+
+reddit discussion:
+https://www.reddit.com/r/haskell/comments/1njlqr/laws_for_the_eq_class/
+
