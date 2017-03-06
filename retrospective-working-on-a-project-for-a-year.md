@@ -88,7 +88,7 @@ there's some set of tooling that thinks it is cool to output ansi control codes 
 
 if you are putting a cache in your build tool, please make a button that deletes the cache that can be pushed by the user. no matter how correct you think you are in your cache implementation.
 
-there's more of a gradual change between "your code compiled" and "the tools needed for your code to build on" than a binary "pre-reqs" / "not pre-reqs" separation: at one end things like stable gcc-style compilers that don't change / don't need to change much, at the other end your code, but in the middle things like library stacks that change every few weeks and are specified as part of "your code" (eg in *.cabal or requirements.txt). having everything from very low down in the stack controlled by one build system makes managing this easier.
+there's more of a gradual change between "your code compiled" and "the tools needed for your code to build on" than a binary (false dichotomy) "pre-reqs" / "not pre-reqs" separation: at one end things like stable gcc-style compilers that don't change / don't need to change much, at the other end your code, but in the middle things like library stacks that change every few weeks and are specified as part of "your code" (eg in *.cabal or requirements.txt). having everything from very low down in the stack controlled by one build system makes managing this easier.
 
 while docker is cool for making images, I think there is value in more traditional packaging tools on top of that - for example, docker images are "linear" and doing naive build X, build Y, build Z incurs additional rebuild expense if (for example) Y doesn't depend on X, but X is changed/rebuilt causing Y to rebuild. (on the plus side, just being able to stick whatever wacky sequence of unix install comands someone came up with for their project is great - for BYOD developer machines, and for testing branches in CI especially? )
 
@@ -114,7 +114,7 @@ build system "[witness certificates](test-witnesses-certificates)" - I only real
 
 making shell quoting work right, especially in the presence of things like `docker run` or `ssh` or `sudo` which are running a piece of command in different environments. UGH.
 
-understanding who and where to report errors (and warnings) isn't well understood - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit. there's an Old New Thing about putting things in the notification bar that is a bit relevant, and some stuff I read ages ago from Google.
+understanding who and where to report errors (and warnings) isn't well understood by our team - you're firing out errors like nobodies business and each one of these could be waking someone up in the night to fix it, when in fact there's no actual (higher level) error at all - eg it's some service is restarting for a bit. there's an Old New Thing about putting things in the notification bar that is a bit relevant, and some stuff I read ages ago from Google.
 
 having a decent desk/chair is good.
 
@@ -156,9 +156,11 @@ Java
 
 what's the best way to test against external APIs? cron scheduled
 runs of master test, where a successful test now doesn't
-inhibit a successful test next time?
+inhibit a successful test next time? (eg. fb/instagram have both changed their APIs when we weren't expecting it, and features are naturally deprecated and switched off over time)
 
 easy access to source code of entire stack is pretty compelling to me - "if only I could add/fix a debug statement at this deep point in the stack". mechanisms in place to allow you to do that, rather than compel a long build. understand how to check out a git repo of the same version that you were using in some other distribution and how to get it in stack in place of automatic one. that will be different depending on the particular packaging check. in haskell "wrap and rethrow" combinators seem nice? (not just adding source location which could be done automatically)
 
 docker is good for "ad hoc" install of code using whatever build/install mechanism you want; at the cost of that build being less reusable in different environments (only as a root for another docker build in linear fashion) - compared to apt or wheels which can be "build" and then "installed" quickly in more arbitrary combinations.
+
+gradual typing - did this with mypy on a python codebase. was perhaps more interesting in getting the devs to think about types and architect their software that way, rather than actually getting typechecking working (which was a slow and partial process)
 
