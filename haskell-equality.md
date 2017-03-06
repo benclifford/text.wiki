@@ -113,4 +113,6 @@ https://www.reddit.com/r/haskell/comments/1njlqr/laws_for_the_eq_class/
 
 
 StablePtr: this will let us, perhaps, see that sometimes [1..] == [1..]
-but not always.
+but not always. also, this lets us know that x,y  are the same
+object; but if x,y have an equality that doesnt' have reflexivity,
+we don't end up with *x ==*y => x = y  (like backwards substitution...)
