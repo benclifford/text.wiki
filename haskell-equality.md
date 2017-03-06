@@ -37,8 +37,9 @@ cache implementation.
 
 `deriving Eq` gives structural equality. but
 manual definitions might not. (define structural
-equality)
-
+equality -- esp. consider Set as "Set [x]" where
+multiple representations exist: [1,2] vs [2,1])
+/
 floats:
 
 nan /= nan (not structural)
