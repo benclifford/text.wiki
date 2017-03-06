@@ -164,3 +164,5 @@ docker is good for "ad hoc" install of code using whatever build/install mechani
 
 gradual typing - did this with mypy on a python codebase. was perhaps more interesting in getting the devs to think about types and architect their software that way, rather than actually getting typechecking working (which was a slow and partial process)
 
+transactions vs connection sharing (esp. multithreading) - non-composability that surprised me and seemed to need some explaining and reasoning, although it seems obvious in hindsight and I'm not sure why I didn't know this as a fact already
+
