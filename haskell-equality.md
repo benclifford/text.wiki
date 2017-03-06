@@ -117,6 +117,6 @@ but not always. also, this lets us know that x,y  are the same
 object; but if x,y have an equality that doesnt' have reflexivity,
 we don't end up with *x == *y => x == y  (like backwards substitution...)
 -- also see StableName, which is "the same" as far as this talk is concerned. maybe better presented with StableName.
-The implication is that &x == &x => x and y are the same object, which doesn't imply x == y because of lack of reflexivity. (but with reflexivity, it does)
-
+The implication is that &x == &x => x and y are the same object, which doesn't imply x == y because of lack of reflexivity. (but with reflexivity, it does).
+reallyUnsafePtrEquality# :: a -> a -> Int# is a fun similarly named thing. (but reallyUnsafe...)
 
