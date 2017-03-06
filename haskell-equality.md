@@ -120,3 +120,5 @@ we don't end up with *x == *y => x == y  (like backwards substitution...)
 The implication is that &x == &x => x and y are the same object, which doesn't imply x == y because of lack of reflexivity. (but with reflexivity, it does).
 reallyUnsafePtrEquality# :: a -> a -> Int# is a fun similarly named thing. (but reallyUnsafe...)
 
+look at all the instances we get in `base` !
+
