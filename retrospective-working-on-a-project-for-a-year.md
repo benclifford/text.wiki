@@ -166,3 +166,4 @@ gradual typing - did this with mypy on a python codebase. was perhaps more inter
 
 transactions vs connection sharing (esp. multithreading) - non-composability that surprised me and seemed to need some explaining and reasoning, although it seems obvious in hindsight and I'm not sure why I didn't know this as a fact already
 
+three(?) different ways of merging stuff into a monorepo, each with upsides and downsides.
