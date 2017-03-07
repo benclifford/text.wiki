@@ -174,3 +174,5 @@ office LANs that don't provide ethernet to each desk but expect you to use wifi.
 
 people doing crazy hacking round to make things better(worse) is made worse by them having root access and them accidentally installing weird things you discover a year later.
 
+I have really liked being given API examples as standalone snippets (curl is my favourite, but standalone any-language code blocks are cool too) - here's the interaction and it's small enough to fit on a single command line.
+
