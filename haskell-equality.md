@@ -121,7 +121,9 @@ newtype wrappers to change Eq definition
 http://reedbeta.com/blog/programmers-intro-to-unicode/ has:
 "For example, the Vietnamese letter “ệ” can be expressed in five different ways:"
 (which should be able to be compared in normal form)
-
+ - internationalised text library has an `original` function which
+   wont' obey (I think) substitution on this. check and use as
+   example if so.
 
 we have to "compute" equality when using ==, and that computaiton might
 not terminate.
