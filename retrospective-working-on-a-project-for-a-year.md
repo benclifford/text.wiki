@@ -177,5 +177,5 @@ people doing crazy hacking round to make things better(worse) is made worse by t
 I have really liked being given API examples as standalone snippets (curl is my favourite, but standalone any-language code blocks are cool too) - here's the interaction and it's small enough to fit on a single command line.
 
 everything-monad (based on IO) is ick. I'd have like to have seen
-our app look something like these IO-like effects: DB-read, DB-write, getCurrentTime, interacts-with-internet (facebook, instagram, geolocation), interacts with persistent local file store
+our particular app (on the server side) look something like these IO-like effects: DB-read, DB-write, getCurrentTime, interacts-with-internet (facebook, instagram, geolocation), interacts with persistent local file store
 
