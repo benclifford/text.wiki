@@ -1,9 +1,17 @@
 haskell equality talk/blog post/presentation notes
 
-present this in a live-ghci style. talk about equality
+present this in a live-ghci style - left hand window
+is ghci, right hand window is (easy to reload) file of
+definitions that we want to preserve; laptop screen is
+either those or my notes. (keybindings to change
+laptop screen between projector and notes, without
+taking projector stuff off projector)
+
+talk about equality
 / equivalence relations as taught in a 1st year discrete
 maths course, but with hands on haskell examples, and
 in the language of haskell.
+
 
 think equality usually think `==`
 
@@ -121,4 +129,7 @@ The implication is that &x == &x => x and y are the same object, which doesn't i
 reallyUnsafePtrEquality# :: a -> a -> Int# is a fun similarly named thing. (but reallyUnsafe...)
 
 look at all the instances we get in `base` !
+
+
+https://courses.csail.mit.edu/6.042/spring17/mcs.pdf s4.4 talks about "Binary Relations"
 
