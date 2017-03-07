@@ -171,3 +171,6 @@ three(?) different ways of merging stuff into a monorepo, each with upsides and 
 office LANs where you can't get to your workstation easily from elsewhere on the internet are ridiculous (that doesn't mean you shouldn't have a firewall...) and a big impediment to me being able to move between (eg) home and office and keep working
 
 office LANs that don't provide ethernet to each desk but expect you to use wifi. ugh.
+
+people doing crazy hacking round to make things better(worse) is made worse by them having root access and them accidentally installing weird things you discover a year later.
+

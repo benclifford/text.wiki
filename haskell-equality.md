@@ -128,8 +128,8 @@ we don't end up with *x == *y => x == y  (like backwards substitution...)
 The implication is that &x == &x => x and y are the same object, which doesn't imply x == y because of lack of reflexivity. (but with reflexivity, it does).
 reallyUnsafePtrEquality# :: a -> a -> Int# is a fun similarly named thing. (but reallyUnsafe...)
 
-look at all the instances we get in `base` !
+look at all the instances we get in `base` ! (hyperlink for later...)
 
 
-https://courses.csail.mit.edu/6.042/spring17/mcs.pdf s4.4 talks about "Binary Relations"
+https://courses.csail.mit.edu/6.042/spring17/mcs.pdf s4.4 talks about "Binary Relations" - points out they are a generalisation of functions on sets. also, a -> a -> Bool is not the only way we might interact with relations (c.f. SQL style `SELECT * WHERE f(a,b)` on a two column SQL relation - that's a binary relation too!)
 

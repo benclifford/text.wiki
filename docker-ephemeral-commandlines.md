@@ -1,5 +1,8 @@
 'c' command
 
+want to run this on a multiuser system where the users are
+not trusted particularly to run stuff as root.
+
 ## NFS Workstation cluster style
 Influences: NFS workstation clusters in late 1990s early 200s but s/workstation/container/. Stack.
 
