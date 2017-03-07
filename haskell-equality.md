@@ -1,5 +1,11 @@
 haskell equality talk/blog post/presentation notes
 
+I'll talk around and about "==": how do you expect
+it behave? where does it misbehave? what happens
+when it misbehaves? over some fairly familar structures
+such as floating point numbers, unicode strings,
+lists and sets.
+
 present this in a live-ghci style - left hand window
 is ghci, right hand window is (easy to reload) file of
 definitions that we want to preserve; laptop screen is
@@ -47,7 +53,12 @@ cache implementation.
 manual definitions might not. (define structural
 equality -- esp. consider Set as "Set [x]" where
 multiple representations exist: [1,2] vs [2,1])
-/
+
+n.b. set behaviour more commonly encountered as (eg)
+map keys (where they are unordered and unique) rather
+than as a Set type themselves.
+
+
 floats:
 
 nan /= nan (not structural)
