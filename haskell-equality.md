@@ -58,6 +58,10 @@ n.b. set behaviour more commonly encountered as (eg)
 map keys (where they are unordered and unique) rather
 than as a Set type themselves.
 
+implement `seqEquals` without Ord constraint so as
+to not cheat (but comment that real set requires that
+for efficiency)
+
 
 floats:
 
