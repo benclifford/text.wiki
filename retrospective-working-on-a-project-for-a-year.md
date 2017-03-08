@@ -179,3 +179,5 @@ I have really liked being given API examples as standalone snippets (curl is my 
 everything-monad (based on IO) is ick. I'd have like to have seen
 our particular app (on the server side) look something like these IO-like effects: DB-read, DB-write, getCurrentTime, interacts-with-internet (facebook, instagram, geolocation), logging, throws/catches IO-like exceptions, interacts with persistent local file store. the getCurrentTime effect is probably the one that needs most explanation: if i have a constant DB/environment and know I'm not interacting with the internet, I should get the same behaviour whenever I run a test. except some stuff changes based on day ("count X in the last 30 days") for example. access to current time captures that effect, which is used a lot. there's a nice link somewhere also about why you should just accept that IO exceptions will happen in anything built on IO, and stop trying to wrap them in EitherT style wrappers.
 
+habitual reading of other peoples commits and commenting on them (even as post-PR changes - eg lets see what happened yesterday / while i was on holiday)
+
