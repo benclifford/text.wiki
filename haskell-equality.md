@@ -148,7 +148,9 @@ reallyUnsafePtrEquality# :: a -> a -> Int# is a fun similarly named thing. (but 
 look at all the instances we get in `base` ! (hyperlink for later...)
 
 
-https://courses.csail.mit.edu/6.042/spring17/mcs.pdf s4.4 talks about "Binary Relations" - points out they are a generalisation of functions on sets. also, a -> a -> Bool is not the only way we might interact with relations (c.f. SQL style `SELECT * WHERE f(a,b)` on a two column SQL relation - that's a binary relation too!)
+https://courses.csail.mit.edu/6.042/spring17/mcs.pdf s4.4 talks about "Binary Relations" - points out they are a generalisation of functions on sets.  a ~ b = (f a == b)
+
+ also, a -> a -> Bool is not the only way we might interact with relations (c.f. SQL style `SELECT * WHERE f(a,b)` on a two column SQL relation - that's a binary relation too!)
 
 as an alternative to "newtype"-ing stuff, can define different
 equivalence relations, such as `setEquals` on regular lists, which
@@ -159,4 +161,4 @@ breakage of eg maps using newtyped == - so maybe introduce stuff
 using named equivalence relations and can then newtype stuff
 only when needed.
 
-
+"is A the same as B?" -- if the answer is "it depends", then equivalence relations are capturing that "it depends"
