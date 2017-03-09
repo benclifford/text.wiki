@@ -191,3 +191,9 @@ virtualenv, stack: good for living in one little world. awkward for moving out o
 
 failure combinators (in haskell) - similar to "we can run these 5 tasks in parallel", "we can run these 5 tasks, even if the first one fails"
 
+at a particular scale, shared filesystem is a fine API component and database - the semantics are mostly understood, it scales well up to a point, there is lots of tooling for working with it, and libraries too.
+
+provenance of stuff in your caches is important when your cache
+is big enough, so that you can do selective invalidation, because
+complete invalidation is prohibitively expensive (and maybe
+no longer possible if it is 'caching' ephemeral data?)
