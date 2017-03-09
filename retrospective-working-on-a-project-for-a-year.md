@@ -100,7 +100,7 @@ stopping devs from throwing stuff over the wall: this doesn't have to be a hosti
 
 dockers garbage collection story sucks
 
-on this project more than any other, i've been in a "patch the sourcecode of some piece of your stack" mode more than in previous ones. I haven't done it a huge amount, but more than previously. Having infrastructure in place to support that (buildosaurus/docker/stack) has been useful
+on this project more than any other, i've been in a "patch the sourcecode of some piece of your stack" mode more than in previous ones. I haven't done it a huge amount, but more than previously. Having infrastructure in place to support that (buildosaurus/docker/stack) has been useful. having it incredibly easy to take exactly the version you have now and patch one line without having to do a port to a different version (i.e. I can grab the source, make no changes, and have the same environment that I have now)
 
 avoid using docker image tags - namespace scoping is wrong for a lot of what I do (branching, multiuser)
 
