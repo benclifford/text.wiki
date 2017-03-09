@@ -189,3 +189,5 @@ expectation of spending at least a day coming up to basic speed on a component w
 
 virtualenv, stack: good for living in one little world. awkward for moving out of that world (and move to docker where the one little world is most of an OS image)
 
+failure combinators (in haskell) - similar to "we can run these 5 tasks in parallel", "we can run these 5 tasks, even if the first one fails"
+
