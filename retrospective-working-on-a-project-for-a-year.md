@@ -186,3 +186,6 @@ multithreading bugs... just don't do multithreading (theano vs rest server - bug
 after working with haskell `do` notation's explicit sequencing I find myself finding effectful function application syntax looking weird. which I shouldn't do, and so need to spend more time in other languages.
 
 expectation of spending at least a day coming up to basic speed on a component with the help of a developer who knows how to use it/change it - without being overtly productive. if you aren't going to do that, you aren't going to be able to develop that component. and so teams end up being the X people or the Y people or the Z people with very little ability to fix each others code / add features they want but the other people don't prioritise.
+
+virtualenv, stack: good for living in one little world. awkward for moving out of that world (and move to docker where the one little world is most of an OS image)
+
