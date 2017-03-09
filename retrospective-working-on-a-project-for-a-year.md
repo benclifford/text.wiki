@@ -181,3 +181,4 @@ our particular app (on the server side) look something like these IO-like effect
 
 habitual reading of other peoples commits and commenting on them (even as post-PR changes - eg lets see what happened yesterday / while i was on holiday)
 
+multithreading bugs... just don't do multithreading (theano, for example, and SQL vs transactions)
