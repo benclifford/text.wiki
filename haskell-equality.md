@@ -1,4 +1,5 @@
 haskell equality talk/blog post/presentation notes
+or perhaps "relations and equality"
 
 I'll talk around and about "==": how do you expect
 it behave? where does it misbehave? what happens
