@@ -198,5 +198,5 @@ is big enough, so that you can do selective invalidation, because
 complete invalidation is prohibitively expensive (and maybe
 no longer possible if it is 'caching' ephemeral data?)
 
-evaporating patch-stack (eg using stg) as an alternative to feature branches
+evaporating patch-stack (eg using stg) as an alternative to feature branches - I like it but probably not for general developers?
 
