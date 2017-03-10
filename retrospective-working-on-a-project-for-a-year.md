@@ -197,3 +197,6 @@ provenance of stuff in your caches is important when your cache
 is big enough, so that you can do selective invalidation, because
 complete invalidation is prohibitively expensive (and maybe
 no longer possible if it is 'caching' ephemeral data?)
+
+evaporating patch-stack (eg using stg) as an alternative to feature branches
+
