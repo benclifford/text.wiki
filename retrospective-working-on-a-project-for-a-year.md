@@ -198,5 +198,5 @@ is big enough, so that you can do selective invalidation, because
 complete invalidation is prohibitively expensive (and maybe
 no longer possible if it is 'caching' ephemeral data?)
 
-evaporating patch-stack (eg using stg) as an alternative to feature branches - I like it but probably not for general developers?
+evaporating patch-stack (eg using stg) as an alternative to feature branches - I like it but probably not for general developers? "i probably want to make this change as a single commit, separate from my other work, but I'm not sure", or "I don't want to test this single commit fully at the moment - i'm confident enough that it works for my development purposes, though". very bad for sharing code (between devs or between workspaces) though.
 
