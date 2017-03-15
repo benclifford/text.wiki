@@ -200,3 +200,5 @@ no longer possible if it is 'caching' ephemeral data?)
 
 evaporating patch-stack (eg using stg) as an alternative to feature branches - I like it but probably not for general developers? "i probably want to make this change as a single commit, separate from my other work, but I'm not sure", or "I don't want to test this single commit fully at the moment - i'm confident enough that it works for my development purposes, though". very bad for sharing code (between devs or between workspaces) though.
 
+picking a build tool (eg stack, or whatever) that fits your current environemtn (eg all haskell) but then when you expand beyond that, your tool is suddenly not as useful: you have to go to a big effort to expand just a tiny bit to accomodate that one file generated with a different tool (but then you are in a situation where it is easier to accomodate other tools) - hence eg move to docker, shake, supporting python, lessc, css munging, purescript
+
