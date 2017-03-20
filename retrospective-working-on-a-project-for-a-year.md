@@ -204,6 +204,6 @@ picking a build tool (eg stack, or whatever) that fits your current environemtn 
 
 leaving really shows how much random fiddling done by a human kept things on path - attempt at 2 weeks of "i won't do anything related to day to day systems poking" didn't work so well...
 
-"that thing is too complicated and I don't understand it without N hours of study, but I wrote this replacemnet thing (which although is complicated) I *do* understand (because I spent 3N hours building it), although you don't understand it without N hours or study (and it's buggy and has no other users and an off-the-cuff made up architecture etc)" - a particular feature of NIH
+"that thing is too complicated and I don't understand it without N hours of study, but I wrote this replacemnet thing (which although is complicated) I *do* understand (because I spent 3N hours building it), although you don't understand it without N hours of study (and it's buggy and has no other users and an off-the-cuff made up architecture, no documentation, no error handling etc)" - a particular feature of NIH
 
 
