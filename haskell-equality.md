@@ -79,7 +79,13 @@ problem.
 different "is almost" rule that *is* equivalence relation
 (and so transitive) - round to 2 d.p. and compare rounded
 figure. (eg round money to nearest currency unit) - but
-1.999998 is no longer `almost` 2.000001
+1.999998 is no longer `almost` 2.000001.
+Simple demo: show that 2 + 2 = 5 (two numbers 'two' == 2,
+(but actually 2.3 (?) so that they get within 0.5 of 2 so
+are == 2, and when we add them, the result, 4.6, is within
+0.5 of 5, so == 5)  (hide the 2.3 in a variable called `two`
+so we can test `two + two == 5`
+)
 
 another property commonly assumed: substitution:
 x == y => f x == f y
