@@ -176,5 +176,5 @@ transitivity example, using > not ==  with list [2,6,10,4,8]
 any element in LHS [2,4,6] is less than every element in
 RHS [8,10] with pivot 7 ... 
 2 < 7,  and 7 < 10 -- but how does that tell us that 2 < 10?
-because < is transitive
+because < is transitive.
 
