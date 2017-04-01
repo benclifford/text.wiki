@@ -185,11 +185,12 @@ multithreading bugs... just don't do multithreading (theano vs rest server - bug
 
 after working with haskell `do` notation's explicit sequencing I find myself finding effectful function application syntax looking weird. which I shouldn't do, and so need to spend more time in other languages.
 
-expectation of spending at least a day coming up to basic speed on a component with the help of a developer who knows how to use it/change it - without being overtly productive. if you aren't going to do that, you aren't going to be able to develop that component. and so teams end up being the X people or the Y people or the Z people with very little ability to fix each others code / add features they want but the other people don't prioritise.
+expectation of spending at least a day coming up to basic speed on a component with the help of a developer who knows how to use it/change it - without being overtly productive. if you aren't going to do that, you aren't going to be able to develop that component. and so teams end up being the X people or the Y people or the Z people with very little ability to fix each others code / add features they want but the other people don't prioritise. this is something I felt guilty about doing before hand.
 
 virtualenv, stack: good for living in one little world. awkward for moving out of that world (and move to docker where the one little world is most of an OS image)
 
 failure combinators (in haskell) - similar to "we can run these 5 tasks in parallel", "we can run these 5 tasks, even if the first one fails"
+- esp note wrt 'go' boilerplating of error handling
 
 at a particular scale, shared filesystem is a fine API component and database - the semantics are mostly understood, it scales well up to a point, there is lots of tooling for working with it, and libraries too.
 
@@ -197,12 +198,15 @@ provenance of stuff in your caches is important when your cache
 is big enough, so that you can do selective invalidation, because
 complete invalidation is prohibitively expensive (and maybe
 no longer possible if it is 'caching' ephemeral data?)
+[eg recompile all debian packages from source... we don't do that
+because we trust that the apt repos are suitable caches of the
+compiled versions]
 
 evaporating patch-stack (eg using stg) as an alternative to feature branches - I like it but probably not for general developers? "i probably want to make this change as a single commit, separate from my other work, but I'm not sure", or "I don't want to test this single commit fully at the moment - i'm confident enough that it works for my development purposes, though". very bad for sharing code (between devs or between workspaces) though.
 
 picking a build tool (eg stack, or whatever) that fits your current environemtn (eg all haskell) but then when you expand beyond that, your tool is suddenly not as useful: you have to go to a big effort to expand just a tiny bit to accomodate that one file generated with a different tool (but then you are in a situation where it is easier to accomodate other tools) - hence eg move to docker, shake, supporting python, lessc, css munging, purescript - but that has its own (different set) of limits.
 
-leaving really shows how much random fiddling done by a human kept things on path - attempt at 2 weeks of "i won't do anything related to day to day systems poking" didn't work so well...
+leaving really shows how much random fiddling done by a human kept things on path - attempt at 2 weeks of "i won't do anything related to day to day systems poking" didn't work so well... also having one person so on call/needed that they can't disappear for two weeks is a bad sign, both for their health and for general company resilience.
 
 "that thing is too complicated and I don't understand it without N hours of study, but I wrote this replacemnet thing (which although is complicated) I *do* understand (because I spent 3N hours building it), although you don't understand it without N hours of study (and it's buggy and has no other users and an off-the-cuff made up architecture, no documentation, no error handling etc)" - a particular feature of NIH
 
