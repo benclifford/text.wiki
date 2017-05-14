@@ -43,3 +43,8 @@ are inherited too...) but we have the ability to put in specific
 overridden mounts in a container if desired (which I've done in
 practice because two versions of a compiler couldn't be built in the
 same home directory even on the same platform (!))
+
+startup time in 'cue' as of mid-may 2017 is way slower than I'd
+like - ok for multiminute build jobs but not for quick commands.
+start and end round trip is about 3s. ugh.
+
