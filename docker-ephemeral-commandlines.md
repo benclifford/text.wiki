@@ -34,3 +34,12 @@ What about trying to run this in an environment where you don't have to trust yo
 Facilitates a style where "complex stuff" doesn't happen in container commandlines: you run one program per container and control it all from the outside, making the assumption that (e.g.) bash is sufficiently consistent for this.
 
 Some stuff (eg pip, stack) wants to cache stuff in your home directory. So in this situation, it crosses between containers. This is a blessing and a curse: you get stuff cached without it needing to be put into the container, and can benefit from fancy application-aware caching; but you have to trust that that caching can cope with a multi-host environment.
+
+In practice, need to be careful about different versions of tools
+putting stuff into ~ which is shared - in the same way as if you had
+a sunos version of a tool and an aix version of a tool that wrote
+incompatible stuff into a shared home directory. (so the downsides
+are inherited too...) but we have the ability to put in specific
+overridden mounts in a container if desired (which I've done in
+practice because two versions of a compiler couldn't be built in the
+same home directory even on the same platform (!))
