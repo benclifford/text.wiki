@@ -1,3 +1,6 @@
+(see also / merge [single-repo-vs-many-modules.md](single-repo-vs-many-modules.md))
+
+
 a few ways:
 
 * submodules

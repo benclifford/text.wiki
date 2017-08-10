@@ -1,3 +1,5 @@
+see also: [git-within-git.md](git-within-git.md)
+
 for relatively small scale apps (small in deployment complexity rather than eg compute/data size)
 for various forms of linking between modules: compile time API / JSON-over-http API
 
