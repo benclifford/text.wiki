@@ -1,4 +1,4 @@
-(see also / merge [single-repo-vs-many-modules.md](single-repo-vs-many-modules.md))
+(see also / merge [single-repo-vs-many-modules](single-repo-vs-many-modules))
 
 
 a few ways:
