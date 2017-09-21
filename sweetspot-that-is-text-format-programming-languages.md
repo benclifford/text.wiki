@@ -14,3 +14,5 @@ this might not be the *only* sweetspot, but it is *a* sweetspot
 
 This also applies, I think, to use of colours to contain original meaning (rather than highlighting meaning) - in ColorForth in the input language; and in Idris error messages, which are coloured but that makes them lose some of their meaning when pasted as plain text.
 
+"don't display things I cannot type"
+
