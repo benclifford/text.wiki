@@ -35,7 +35,7 @@ I've done with each one. (They're in subject/chronological order ... ish)
 
  *  not completed: dog collar. animal mounted. fiddling with power supplies. HSV colour model for rainbows. need to redesign with smaller CPU board and battery as the target dog is smaller than I imagined.
 
-trinkets:
+### trinkets:
 
  *  attiny85 8-led cube. multiplexed PWM in software driving 8 LEDs from 5 pins. small (9x9) circuit board. ATtiny without the arduino firmware/bootloader. gamma correction in C.
 
