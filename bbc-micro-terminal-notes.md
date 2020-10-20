@@ -36,3 +36,6 @@ echo -en "REM Hello\r" > /dev/ttyS0
 `-en` changes end of line handling: -n turns off the default line ending which is CRLF, and -e and \r together
 send a single carriage return, no linefeed. Without doing this, the BBC cursor is moved around one line on screen
 by the LF being interpreted as a down arrow.
+
+
+Sending `*FX2,0` on the serial port will switch BBC input back to the BBC keyboard.
