@@ -46,4 +46,4 @@ For LSC Halloween a few years I made projects:
 
  *  attiny85 8-led cube. multiplexed PWM in software driving 8 LEDs from 5 pins. small (9x9) circuit board. ATtiny without the arduino firmware/bootloader. gamma correction in C.
 
- * FPGA rotary encoder twiddleboard: FPGA, verilog (in github repo), rotary encoder, PWM-in-FPGA, rotary-encoder-in-FPGA, counter-in-FPGA
+ * FPGA rotary encoder twiddleboard: TinyFPGA-BX FPGA, verilog (in github repo), rotary encoder, PWM-in-FPGA, rotary-encoder-in-FPGA, counter-in-FPGA
