@@ -30,13 +30,15 @@ For LSC Halloween a few years I made projects:
 
  * beer bottle. putting 24 white LEDs in a bottle. "upcycling". ornament making. verowire. snappable breadboard. big red toggle button. this was a move away from tryig to put fancy electronics in every project and do something that was electronically simple.
 
- * marmite.  switch mounting. dremel use. gift for mother. first thing i've built as a gift for a person. similar to the beer bottle, electronics wise, so in some sense a v2 of that. [someone requested their own one of these too]
+ * marmite(1).  switch mounting. dremel use. gift for mother. first thing i've built as a gift for a person. similar to the beer bottle, electronics wise, so in some sense a v2 of that. [someone requested their own one of these too]
 
  * coronabottle: cross-compiling rust on attiny85. rotary encoder. (using 8-led cube PWM tecniques, but rewritten in rust, aha) i've previously use rust in bike wheel project, but compiling and running on ARM.
 
+ * not completed: marmite2: attempt at a slightly better build: power through the side of the lid, not the top, with the component from supplier being a PCB mountable USB connector which I've put onto snappable board. and the LEDs are now split over 4 separate boards, also intended to be stuck (with glue gun) onto the inside of the lid. rather than a mini-board hanging down off switch, which marmite1 was.
+
 ### out and about:
 
- *  bike wheel. dotstar. circuitry mounted in bike. magnet sensor. very realtime (wheel spinning speed). persistence of vision. rust in realtime.
+ *  bike wheel. dotstar. circuitry mounted in bike. magnet sensor. very realtime (wheel spinning speed). persistence of vision. rust in realtime.   later: modes like swirlclock. rendered text (really, just a rendered bitmap)
 
  *  not completed: dog collar. animal mounted. fiddling with power supplies. HSV colour model for rainbows. need to redesign with smaller CPU board and battery as the target dog is smaller than I imagined.
 
