@@ -26,7 +26,7 @@ For LSC Halloween a few years I made projects:
 
  * swirlclock. neopixel fairy light string. driving neopixel from rasperry pi. -  first thing i've made a second one of to give to someone else. Ongoing adventures with seeing what breaks in someone else's house and having to fix via zoom (and one in-person visit).
 
-### night lights:
+### lamps:
 
  * beer bottle. putting 24 white LEDs in a bottle. "upcycling". ornament making. verowire. snappable breadboard. big red toggle button. this was a move away from trying to put fancy electronics in every project and do something that was electronically simple.
 
@@ -35,6 +35,8 @@ For LSC Halloween a few years I made projects:
  * coronabottle: cross-compiling rust on attiny85. rotary encoder to actually control something - twiddleboard used a colour one earlier but nothing serious. (using 8-led cube PWM tecniques, but rewritten in rust, aha) i've previously use rust in bike wheel project, but compiling and running on ARM. trying colour spectrum using non-RGB: red, yellow and white LEDs to allow a shift through a fire-like spectrum. given as gift.
 
  * marmite2: a slightly better build: power through the side of the lid, not the top, with the component being a PCB mountable USB connector which I've put onto snappable board. and the LEDs are now split over 4 separate boards, stuck (with glue gun) onto the inside of the lid. rather than a mini-board hanging down off switch, which marmite1 was. The main problem with this build was that with the usb connector on the side of the lid, it cannot screw onto the jar entirely. given as gift.
+
+ * jamjar: the neopixel string from my spiralclock, stuffed in a jam jar. Pi Pico running circuitpython. Expecting to use rotary encoder to change modes, but potentially also captouch. Has a similar feel software-wise so far to spiralclock.
 
 ### out and about:
 
