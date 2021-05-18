@@ -49,8 +49,6 @@ Python has type annotations (yes, really, [PEP-484](https://www.python.org/dev/p
 
 ## Misc notes to sort
 
-* why this works for python: we're a python library. so "users" are already in python mode: at the very least for syntax (which IMO is a *major* stumbling block: familiarity rather than which syntax is best) and later on for more advanced stuff
-
 * maybe a mistake we made: conflation of composing the components, with configuring the componetns.
    - object construction at config time
    - leads to a .start() method that is the "real start" time
