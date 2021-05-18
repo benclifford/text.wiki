@@ -69,43 +69,39 @@ There is a bit of a jumble between configuration-like construction (where specif
 
 This same jumble means that configurations are single-use per python process: the component objects usually aren't expecting to be used in multiple python configurations. Some behaviour that is "initialisation at construction" should really be "initialization at .start()" to fix this. See deepcopy section later.
 
+This can also lead to developer-level staging confusion: merely importing a configuration into scope should be a "safe" thing to do, right? (but it isn't because initialization can do stuff, including fail)
+
 On the plus side, externally provided plugins fit in very naturally: each layer of configuration expects to be given a properly configured component object for the layer below it. It cares that the component is a Python object implementing the correct interface. It does not care where that Python object comes from or what was necessary to configure it: Python already implements features to support libraries and instantiating classes from those libraries: the `import` keyword is part and parcel of everyday Python programming.
 
 On the whole, then, I don't have a strong opinion on whether this conflation is a good or bad thing.
 
+## Representing configurations
 
-## Misc notes to sort
+There are a couple of places where the construct-as-you-go approach works badly. Both places come down to roughly an attempt to represent the original configuration (for example as found in python source files) when given only in-process configured component objects.
 
+Firstly, it is useful to record the current configuration at the start of each of parsl's log files.
 
-* serialisation back out:
-    we want to at least log the configuration you're using. can ask each layer to write itself out. python already has __repr__ for TK-machine-readable-ish output (vs __str__) 
-    python mixin to help with that - but means we need to cache constructor parameters. this makes sense in "config-like" land but not in "component-like" land. nothing requires that mixin to be used (which is a blessing and a curse: can implement own more intelligent output-  in practice that hasn't happened... and its easy to forget and not notice at review... leaving a more usless __repr__ form of just classname and object id)
-    can only write out "fully normalised" output - by this stage we don't get to see the input syntax tree - the other representation of that is the original source code. helper functions/variables disappear.
-    eg1: helper functions including things like: "the IP address of the current host" - it would be useful to know that someone used that function rather than wrote a literal IP address, for example, when debugging someones log files) 
-    eg2:
-            storage_access=[FTPInTaskStaging(), HTTPInTaskStaging(), NoOpFileStaging()], 
-   this is actually the default value for storage access, and it might be nice to represent that the user left this to default (in addition to the actual "value" of the default)
-   - deepcopy has related issues - see conflation section.
-   - this has led to some developer tangles: "of course" you can copy or print out a config, right?
+Python objects are equipped with a [`__repr__` method](https://docs.python.org/3/library/functions.html#repr) which is intended to roughly give a "here's how to construct me" view of an object. For complex objects, this doesn't by default actually give much useful information reconstructionwise, but 
 
-* config file loading
-    - python lets you dynamically load and run python code - so you can load a config file based on eg a command line parameter.
-    - but those are in some sense "special" (or at least different to normally imported files) and that sometimes causes trouble - eg interacts weirdly with serialisation (which we do lots of, over the network).
+Parsl provides a helper ([RepresentationMixin](https://github.com/Parsl/parsl/blob/bf83c06af78ac0e4243fa2b6686d3b99110cf01c/parsl/utils.py#L160)) which requires classes to follow a particular convention on constructor parameter and object property naming, and requires developers to remember to add it to each configuration class.
 
-* effectful config loading: at present, if you run pytest, it loads a bunch of config files (beacuse it loads *all* .py files to look for tests) and some of those are effectful-on-import - for example, generating network traffic to determine own IP address. (generally bad to write effectful-on-import stuff from a python perspective, but from a config-in-a-config file perspective, just want to write out your config and not do more awkward stuff that we've done) - clash of what is right for python (dont' do stuff just for importing) vs what is right for configuration files (write the config file with as little fluff round it as needed).
-  - cannot "re-use" a config because its active componetns not a config. need a whole new python process (perhaps?) and cannot duplicate configs without further support (see other comment(s) on deepcopy)
+A deeper problem comes when trying to extract the users original intention: what is output is "fully normalised" configuration, after helper functions, variable substitutions, default arguments, ... have been applied.
 
-* embedding other language fragments
-   * eg. slurm configuration prefixes
-      - show a slurm .submit file with #headers
-   * pretty ugly. multiline literals in python are ugly either with \n or """ syntax. although """ looks nicer. but it's doable.
+For example, a user might have configured an executor to use a local address using the `address_by_hostname()` configuration helper. What would be passed to the executor (and so what would be written out by `repr`) would be a Python `str` (string) object) returned by that helper.
 
-* embedding configs inside other configs, not as files: same python config style works for workflows themselves, which can then embed a workflow 
+This is useful information when trying to understand what the configuration evaluated to, but it isn't the same as the raw configuration the user fed in to start with. The fact that the `address_by_hostname` "configuration option" was used is been lost.
 
-why this isn't an approach i recommend for everyone: (WHY YOU SHOULDNT DO THIS)
-  * principal benefit (to me) is that users are already in pythonbrain, so python is the obvious candidate. especially given our workflow library principle which is write your stuff as an embedded python DSL sort of thing.  If you aren't making sometihng very strongly python oriented, then probably most of these benefits disappear.
-  * but maybe some of the points carry over into a more general "write your configurations in your existing programming language" concept.
+A second problem, mentioned previously, is that configurations are single-use, and so maybe it would be nice to somehow "copy" a configuration for re-use. The lack of representation of what the configuration originally intended (rather than what the configuration evaluated to as Python values) causes trouble here too.
 
-* mutability in test suite using python syntax - this is icky but done.
+This has led to some developer tangles: it is "obvious" but wrong that you can print out/copy/otherwise serialise a configuration.
 
+## Why you shouldn't do this
 
+Most good things in the Parsl case flow from users already being in Python mode.
+
+If you aren't already in Python mode, those benefits don't flow.
+
+But perhaps many of the considerations in this file apply to whichever runtime-interpretable programming language you happen to be living in.
+
+--
+Ben Clifford, Berlin, May 2021
