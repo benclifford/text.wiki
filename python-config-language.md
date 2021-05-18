@@ -22,7 +22,7 @@ Initially, our configuration was JSON. Now we use Python syntax. Both of these a
 
 Python syntax would probably be an unusual choice for a general configuration language. However, our software is a Python library, and so we expect users to already be familiar with Python syntax, or at least interesting in learning it for the purposes of using the library, and we do not expect familiarity with anything else: some of our users would be comfortable with JSON, others come from a FORTRAN tradition.
 
-## Python semantics
+## Language features that drive expressibility
 
 It is common to write out a Parsl configuration file without using any serious language features. Such configuration files look mostly like a mechanical translation of their JSON form. Some users seem to internalize that style as "this is just a traditional text file configuration format."
 
@@ -35,7 +35,7 @@ Most commonly I've seen:
 
 One downside of this is that some users who have internalised the format as "this is just a text file" then start wondering... what does this "keyword" mean? ... when it's actually a variable defined elsewhere (obvious from the syntax, if you're treating it as Python syntax; but not obvious if you aren't), and what other "keywords" can I put here? ... when it's actually just a function call. (and why does *this* keyword have `()` after it but *that* one doesn't?)
 
-## Language features that are nice to have
+## Langauge features that drive usability
 
 Python has type annotations (yes, really, [PEP-484](https://www.python.org/dev/peps/pep-0484/)) and inline documentation for constructors and functions. Again, these are nothing special for a regular programming language, but we use them as follows:
 
@@ -46,6 +46,8 @@ Python has type annotations (yes, really, [PEP-484](https://www.python.org/dev/p
 * At-REPL help is available using `help()` based on docstrings, with the same advantages.
 
 * In Python-aware editors such as vscode with a Python language server, mouse-over popups/autocomplete appear when editing your configuration files, showing relevant documentation. This is the sort of feature that I think we would be extremely unlikely to implement for a JSON-style configuration format, and for me is probably the biggest "interesting thing absolutely for free" feature of using Python configs.
+
+* From the parsl developer perspective, configuration options look like arguments and object properties (because they are). This feels easier to deal with (to me) than having a separate universe of configuration options.
 
 ## Misc notes to sort
 
@@ -83,8 +85,10 @@ Python has type annotations (yes, really, [PEP-484](https://www.python.org/dev/p
 
 * embedding configs inside other configs, not as files: same python config style works for workflows themselves, which can then embed a workflow 
 
-why this isn't an approach i recommend for everyone:
+why this isn't an approach i recommend for everyone: (WHY YOU SHOULDNT DO THIS)
   * principal benefit (to me) is that users are already in pythonbrain, so python is the obvious candidate. especially given our workflow library principle which is write your stuff as an embedded python DSL sort of thing.  If you aren't making sometihng very strongly python oriented, then probably most of these benefits disappear.
   * but maybe some of the points carry over into a more general "write your configurations in your existing programming language" concept.
 
 * mutability in test suite using python syntax - this is icky but done.
+
+
