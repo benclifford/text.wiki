@@ -1,11 +1,14 @@
-Configuration via Python Objects
-================================
+# Configuration through Python Objects
 
-This file started as some notes while I was wondering about making a submission
-to CONFLANG 2021.
+I work on [Parsl](http://parsl-project.org/), a Python workflow library. In 2016, we switched from a JSON configuration format to configuration using Python objects [commit](https://github.com/Parsl/parsl/commit/0a2b647300120f730543ef492c34bf81d88f25ef) [issue #133](https://github.com/Parsl/parsl/issues/133)
 
-In ~2016 parsl, our python workflow library (parsl), switched from a json config format to
-representing configurations in python.
+This file contains some of my opinions on experiences since then. It started as some notes I made while I was wondering about making a submission to [CONFLANG 2021](https://2021.splashcon.org/home/conflang-2021).
+
+## What we had before, and what it turned into
+
+
+
+## Misc notes to sort
 
 * why this works for python: we're a python library. so "users" are already in python mode: at the very least for syntax (which IMO is a *major* stumbling block: familiarity rather than which syntax is best) and later on for more advanced stuff
 
@@ -45,7 +48,7 @@ language features benefited from mostly:
   * familiar syntax (identical to what people are already using)
   * simple variables
   * imports
-  * documentation like any other API parameters: urge to document as successful (or as unsuccessful) as documenting the other APIs - tooling aligns (eg sphinx) and generated documentation is bundled in with other stuff: there is no difference between "configuration" and other parts of the API - I think this has led to us having a much more aligned/tracking/up to date documentaiton for configuration because it lives right there.
+  * documentation like any other API parameters: urge to document as successful (or as unsuccessful) as documenting the other APIs - tooling aligns (eg sphinx) and generated documentation is bundled in with other stuff: there is no difference between "configuration" and other parts of the API - I think this has led to us having a much more aligned/tracking/up to date documentaiton for configuration because it lives right there.  Python native help: at REPL, `help(SlurmProvider)` or sphinx rendered.
 
 * typeguard
    - python has type annotations. (yes, for years)
