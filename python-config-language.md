@@ -49,16 +49,33 @@ Python has type annotations (yes, really, [PEP-484](https://www.python.org/dev/p
 
 * From the parsl developer perspective, configuration options look like arguments and object properties (because they are). This feels easier to deal with (to me) than having a separate universe of configuration options.
 
+## Conflating construction, configuration and composition
+
+Parsl is made up of a number of components which can be fitted together to suit the needs of a user.
+
+The configuration style that we adopted conflates the configuration, initialisation and composition of these components: a Parsl `Config` object is constructed (in the Python sense) to compose various other components (hierarchically) which must already have been constructed (in the Python sense) in order that they can be passed as parameters to the `Config` constructor.
+
+The program source text defines the configuration for a component, but that configuration never lives in the Python runtime: the only thing constructed in the Python runtime is the component itself.
+
+This has some downsides:
+
+Component construction happens deepest-first, under the control of the Python interpreter. There is no parsl-level context provided to each component at construction time, so each component does not know what it ultimately will be contained in.
+
+This leads to components having a `.start()` method where more initialisation can happen, once the whole configuration hierarchy has been constructed.
+
+It also often means that loggging happens too early - most notably, before parsl's logging initialisation has happened. Nothing in this style allows us to easily force that parsl has had a chance to initialise before configuration construction happens.
+
+There is a bit of a jumble between configuration-like construction (where specification of a parameter is merely copied into some internal property) and initialization-like construction (where the object does things like make network accesses or starts helper processes). The latter means that merely importing a configuration using `import` makes "stuff happen" that can be surprising and unwanted.
+
+This same jumble means that configurations are single-use per python process: the component objects usually aren't expecting to be used in multiple python configurations. Some behaviour that is "initialisation at construction" should really be "initialization at .start()" to fix this. See deepcopy section later.
+
+On the plus side, externally provided plugins fit in very naturally: each layer of configuration expects to be given a properly configured component object for the layer below it. It cares that the component is a Python object implementing the correct interface. It does not care where that Python object comes from or what was necessary to configure it: Python already implements features to support libraries and instantiating classes from those libraries: the `import` keyword is part and parcel of everyday Python programming.
+
+On the whole, then, I don't have a strong opinion on whether this conflation is a good or bad thing.
+
+
 ## Misc notes to sort
 
-* maybe a mistake we made: conflation of composing the components, with configuring the componetns.
-   - object construction at config time
-   - leads to a .start() method that is the "real start" time
-   - logging happens too early: before the init call, because we construct all the stuff before init. can't log errors in constructors.
-   - tendency to put "interesting behaviour" into constructor - that's not "config-like", that's "component-like"
-   - interaction with plugins: you plug in a plug in by configuring it. nothing more. that's pretty natural.
-   - conflating components and configs means configs are "single use" per python process. once it's imported and used, it's been used. there's no mechanism to instantiate a config multiple times... (and deep copy has same issues as covered in the serialisation section)
-   - no clear distinction between plugging in a plug in and "configuring" it - this can be an advantage too. no separate "config file" that is interacted with differently to everything else.
 
 * serialisation back out:
     we want to at least log the configuration you're using. can ask each layer to write itself out. python already has __repr__ for TK-machine-readable-ish output (vs __str__) 
