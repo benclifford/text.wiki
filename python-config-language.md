@@ -14,7 +14,7 @@ If you're into embedded languages, perhaps you could describe this as a shallow 
 
 ## Syntax
 
-Any configuration language has some lexical(?) syntax which (people can bikeshed over plenty](https://wiki.haskell.org/Wadler's_Law).
+Any configuration language has some lexical(?) syntax which [people can bikeshed over plenty](https://wiki.haskell.org/Wadler's_Law).
 
 It's nice to use someone else's syntax which is already well understood: learning a new syntax (for me at least) is a massive stumbling block. (I *still* don't have a proper gut feel for whats going on with YAML, for example, and I remember plenty of confusion trying to understand Haskell/Python significant-indentation when I'd been using C/Java `{}`s for years.)
 
