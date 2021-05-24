@@ -8,6 +8,8 @@ This file contains some of my opinions on experiences since then. It started as 
 
 TK examples of json and post-json configs (eg in issue #133)
 
+A configuration can live inside the code (perhaps modularised and imported as with any other Python module) or it can live in its own dynamically loaded file (loaded using the same Python mechanisms that might dynamically load plugins, for example).
+
 ## As an Embedded Domain Specific Language (EDSL)
 
 If you're into embedded languages, perhaps you could describe this as a shallow embedding (TK link for def of that phrase) and you would recognise most of the rest of this document as describing the advantages and disadvantages of such a shallow embedding. If you don't know what that means, that's fine - you don't need to be an EDSL fanatic to read this page.
