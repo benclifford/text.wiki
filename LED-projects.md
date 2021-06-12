@@ -26,6 +26,8 @@ For LSC Halloween a few years I made projects:
 
  * swirlclock. neopixel fairy light string. driving neopixel from rasperry pi. -  first thing i've made a second one of to give to someone else. Ongoing adventures with seeing what breaks in someone else's house and having to fix via zoom (and one in-person visit).
 
+ * jamjar-repurposed: take away the jam jar, you just have a string of lights with the same cool patterns. gave away two of these. made 2x snappable-proto-boards. Then ordered some PCBs - had to find a vendor (aisler) and learn how to use KiCad. looks good just draped around stuff/people, or attached to wall. 3xPCBs not arrived yet (minimum order was 3).
+
 ### lamps:
 
  * beer bottle. putting 24 white LEDs in a bottle. "upcycling". ornament making. verowire. snappable breadboard. big red toggle button. this was a move away from trying to put fancy electronics in every project and do something that was electronically simple.
@@ -36,7 +38,8 @@ For LSC Halloween a few years I made projects:
 
  * marmite2: a slightly better build: power through the side of the lid, not the top, with the component being a PCB mountable USB connector which I've put onto snappable board. and the LEDs are now split over 4 separate boards, stuck (with glue gun) onto the inside of the lid. rather than a mini-board hanging down off switch, which marmite1 was. The main problem with this build was that with the usb connector on the side of the lid, it cannot screw onto the jar entirely. given as gift.
 
- * jamjar: the neopixel string from my spiralclock, stuffed in a jam jar. Pi Pico running circuitpython. Expecting to use rotary encoder to change modes, but potentially also captouch. Has a similar feel software-wise so far to spiralclock.
+ * jamjar: the neopixel string from my spiralclock, stuffed in a jam jar. Pi Pico running circuitpython. Rotary encoder to change modes. Has a similar feel software-wise so far to spiralclock. snappable protoboard ot make a board that fits nicely on top of the Pi Pico. github repo: CONFITURE
+
 
 ### out and about:
 
