@@ -105,5 +105,11 @@ If you aren't already in Python mode, those benefits don't flow.
 
 But perhaps many of the considerations in this file apply to whichever runtime-interpretable programming language you happen to be living in.
 
+## Mottos
+
+Construction-is-configuration
+
+Something to do with composition?
+
 --
 Ben Clifford, Berlin, May 2021
