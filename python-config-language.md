@@ -107,9 +107,9 @@ But perhaps many of the considerations in this file apply to whichever runtime-i
 
 ## Mottos
 
-Construction-is-configuration
+* Construction-is-configuration
 
-Something to do with composition?
+* Configuration-by-composition
 
 --
 Ben Clifford, Berlin, May 2021
