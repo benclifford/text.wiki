@@ -35,7 +35,7 @@ There are two broad stages:
 
 1. Prepare the candidate sources trees all in a row next to each other.
 
-2. Build/test those source trees, with all references to other components
+2. Test those source trees, with all references to other components
 being pointed at those source trees.
 
 # 1. Prepare the candidate source trees all in a row next to each other.
@@ -53,6 +53,28 @@ In GitHub Actions, my choice of branches is that everything builds from the
 `main` branch except the repository in which the candidate PR lives, in which
 case the PR candidate is checked out.
 
+While developing features across repos, it would also be reasonable for
+a branch to override the branches of other repos for testing.
+
+# 2. Test those source trees
+
+Test those checkout source trees. Those source trees will reference each other
+somehow (because they are integrated).
+
+For example, in one project of my projects there are two ways in which
+source trees interact:
+
+* `docker-compose` builds Docker images from several
+source trees and connects them together via the filesystem and network
+connections.
+
+* some repositories provide python modules which can be installed into the
+python environments of other components. [I'm still messing around making
+this happen in my main project which wants to do this inside docker...]
+
+It is important that *every* reference to another component comes from the
+local source tree, and not from (for example) a different version in an
+online image or package respository.
 
 
 ## Implementing this in Github Actions
