@@ -1,4 +1,8 @@
-aim is to do a wide-area London-centric pubcrawl involving lots of different forms of transport
+This has been done: writeup here:
+
+http://www.hawaga.org.uk/ben/london/transportcrawl/
+
+Original scratchpad of potential modes:
 
 * london underground
 * millenium funicular
@@ -16,3 +20,4 @@ aim is to do a wide-area London-centric pubcrawl involving lots of different for
 * DLR
 * crossrail
 * night-bus/night-tube
+
