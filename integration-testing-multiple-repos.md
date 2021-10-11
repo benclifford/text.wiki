@@ -160,3 +160,7 @@ mocked code) or integrate with the real thing.
 
 My opinion mostly is that you should embrace that integration, rather than
 trying to work around it with mocks.
+
+## Conclusion
+
+Please use a monorepo.
