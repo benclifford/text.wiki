@@ -150,3 +150,13 @@ I'm a fan of a small number of large repos (aka monorepos), and my general
 feeling is that if a project is so tightly coupled that it needs the
 techniques described in this note, then it is likely to be better off inside
 a monorepo. This can facilitate much more atomic commits across components.
+
+## All tests are integration tests
+
+Not really true, *but* a large chunk of code that I've worked on needs to
+interact with other modules, even for really basic testing: either you need
+to mock that up (and be integrating with a different fake version of the
+mocked code) or integrate with the real thing.
+
+My opinion mostly is that you should embrace that integration, rather than
+trying to work around it with mocks.
