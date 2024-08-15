@@ -10,6 +10,8 @@ inotify
 pollfd
 eventfd
 signalfd
+timerfd
+epoll
 pidfd
 ebpf map
 ebpf program
