@@ -2,6 +2,7 @@ I keep finding different types of file descriptor usable in the linux kernel and
 
 so here are a few types:
 
+```
 files
 berkeley sockets
 pipes
@@ -15,6 +16,7 @@ ebpf program
 ebpf link
 ebpf iterator
 ebpf token
+```
 
 userland:
 zmq - that library can return fds using OS specific (eg eventfd) fd type but also needs library specific interactions to happen, not specificlaly eventfd interactions - so it's a "userland type"?
