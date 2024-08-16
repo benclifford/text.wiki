@@ -3,7 +3,8 @@ I keep finding different types of file descriptor usable in the linux kernel and
 so here are a few types:
 
 ```
-files - including device files that you might only make IOCTLs on
+files
+- including device style files. see $ git grep 'struct file_operations' for a few *thousand*
 berkeley sockets
 shared memory - shm_open
 shared memory - memfd_create
