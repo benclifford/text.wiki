@@ -3,7 +3,7 @@ I keep finding different types of file descriptor usable in the linux kernel and
 so here are a few types:
 
 ```
-files
+files - including device files that you might only make IOCTLs on
 berkeley sockets
 pipes
 inotify
