@@ -18,6 +18,8 @@ ebpf program
 ebpf link
 ebpf iterator
 ebpf token
+perf_event
+userfaultfd
 ```
 
 userland:
