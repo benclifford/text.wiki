@@ -6,6 +6,7 @@ so here are a few types:
 files - including device files that you might only make IOCTLs on
 berkeley sockets
 shared memory - shm_open
+shared memory - memfd_create
 pipes
 inotify
 pollfd
