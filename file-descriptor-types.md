@@ -10,7 +10,6 @@ shared memory - shm_open
 shared memory - memfd_create
 pipes
 inotify
-pollfd
 eventfd
 signalfd
 timerfd
