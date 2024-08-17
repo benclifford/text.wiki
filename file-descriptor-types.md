@@ -22,6 +22,7 @@ ebpf iterator
 ebpf token
 perf_event
 userfaultfd
+io_uring
 ```
 
 userland:
