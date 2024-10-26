@@ -23,6 +23,7 @@ ebpf token
 perf_event
 userfaultfd
 io_uring
+various namespace fds from /proc/$pid/ns/*
 ```
 
 userland:
