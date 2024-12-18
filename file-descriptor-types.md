@@ -24,6 +24,7 @@ perf_event
 userfaultfd
 io_uring
 various namespace fds from /proc/$pid/ns/*
+O_PATH path references (option to `open`)
 ```
 
 userland:
