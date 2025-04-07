@@ -162,5 +162,8 @@ Code formatting
 
 don't reformat code to your own personal preferred style
 
+related, don't configure your editor to your own personal style and then push reformats as part of other changes
+
 Big formatting changes: if you want to introduce big formatting changes across the codebase, introduce an appropriate check into the CI workflow (as happens with flake8) to preserve/enforce that formatting rule as the codebase continues to change.
 
+don't commit cross codebase reformats as an "easy first contribution" - it might have been easy for you to press the reformat button. it's not super easy to review. it probably makes a merge conflict that needs manual fixup for every open PR and every devlepment branch
