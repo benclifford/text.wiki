@@ -76,11 +76,11 @@ tram 27
 
 [garten der welt cable car]
 
-19:00 blumbergerdam
+19:00 blumberger damm
 
 <hr>
 
-19:12 blumbergerdam
+19:12 blumberger damm
 
 [u5/u8]
 
