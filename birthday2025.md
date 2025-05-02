@@ -9,7 +9,45 @@
 13:49 walk into the woods
 
 14:12 kruggasse
-F24 ferry (mystery timetable)
+[F24 ferry (mystery timetable)]
 14:42 ferry complete
 
 14:42 walk into the woods again
+
+14:59 grunheider weg (depart)
+bus 161
+15:04 rahnsdorf (arrive)
+
+15:09 rahnsdorf (depart)
+tram 67/60
+15:41 Parkeisenbahn wuhlheide (arrive)
+
+16:00 Parkeisenbahn (round trip)
+[parkeisenbahn]
+16:31 round trip complete
+
+17:18 parkeisenbahn (depart)
+tram 27
+17:38 tierpark
+
+17:52 tierpark
+[u5]
+18:03 kienberg
+
+18:15 kienberg
+[garten der welt cable car]
+19:00 blumbergerdam
+
+19:12 blumbergerdam
+[u5/u8]
+20:09 gesundbrunnen
+
+20:09 gesunbrunnen
+[beer/bar on ICE 1717 with Deutschlandticket]
+20:24 sudkreuz
+
+20:24 sudkreux
+ringbahn
+
+
+protokoll
