@@ -1,5 +1,5 @@
 * 12:30 Helin 2 Spati, Boxhagener Strasse 21
-
+<hr>
 * 12:42 Frankfurter Tor, U5 (depart)
 * 12:57 Elsterwerder Platz (arrive)
 
