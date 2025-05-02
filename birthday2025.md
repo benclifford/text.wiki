@@ -2,12 +2,16 @@
 
 <hr>
 
-* 12:42 Frankfurter Tor, U5 (depart)
+* 12:42 Frankfurter Tor (depart)
+
+[U5]
+
 * 12:57 Elsterwerder Platz (arrive)
 
 <hr>
 
 * 13:05 Elsterweder Platz (depart)
+
 * 13:49 Ordenheimer Strasse (arr)
 
 <hr>
@@ -17,45 +21,91 @@
 <hr>
 
 14:12 kruggasse
-[F24 ferry (mystery timetable)]
+
+[F24 row-boat ferry (mystery timetable)]
+
 14:42 ferry complete
+
+<hr>
 
 14:42 walk into the woods again
 
+<hr>
+
 14:59 grunheider weg (depart)
+
 bus 161
+
 15:04 rahnsdorf (arrive)
 
+<hr>
+
 15:09 rahnsdorf (depart)
+
 tram 67/60
-15:41 Parkeisenbahn wuhlheide (arrive)
+
+15:41 Hauptbahnhof - Parkeisenbahn Wuhlheide (arrive)
+
+<hr>
 
 16:00 Parkeisenbahn (round trip)
+
 [parkeisenbahn]
+
 16:31 round trip complete
 
+<hr>
+
 17:18 parkeisenbahn (depart)
+
 tram 27
+
 17:38 tierpark
 
+<hr>
+
 17:52 tierpark
+
 [u5]
+
 18:03 kienberg
 
+<hr>
+
 18:15 kienberg
+
 [garten der welt cable car]
+
 19:00 blumbergerdam
 
+<hr>
+
 19:12 blumbergerdam
+
 [u5/u8]
+
 20:09 gesundbrunnen
 
+<hr>
+
 20:09 gesunbrunnen
+
 [beer/bar on ICE 1717 with Deutschlandticket]
+
 20:24 sudkreuz
 
+<hr>
+
 20:24 sudkreux
+
 ringbahn
+
 21:05 storkowerstrasse
+
+<hr>
+
+spaetiwalk
+
+<hr>
 
 21:30 Protokoll
