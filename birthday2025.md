@@ -1,4 +1,4 @@
-* 12:30 Helin 2 Spati, Boxhagener Strasse 21
+* 12:30 Helin 2 Spati, Boxhagener Strasse 21 :beers: 
 
 <hr>
 
@@ -98,11 +98,11 @@ tram 27
 
 <hr>
 
-20:24 sudkreuz
+20:30 sudkreuz
 
 ringbahn
 
-21:05 storkowerstrasse
+20:45 Ostkreuz
 
 <hr>
 
