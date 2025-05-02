@@ -1,12 +1,20 @@
 * 12:30 Helin 2 Spati, Boxhagener Strasse 21
+
 <hr>
+
 * 12:42 Frankfurter Tor, U5 (depart)
 * 12:57 Elsterwerder Platz (arrive)
+
+<hr>
 
 * 13:05 Elsterweder Platz (depart)
 * 13:49 Ordenheimer Strasse (arr)
 
+<hr>
+
 13:49 walk into the woods
+
+<hr>
 
 14:12 kruggasse
 [F24 ferry (mystery timetable)]
