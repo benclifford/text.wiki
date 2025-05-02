@@ -1,4 +1,4 @@
-* 12:30 Helin 2 Spati, Boxhagener Strasse 21 :beers: 
+* 12:15 Helin 2 Spati, Boxhagener Strasse 21 :beers: 
 
 <hr>
 
