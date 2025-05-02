@@ -48,6 +48,6 @@ tram 27
 
 20:24 sudkreux
 ringbahn
+21:05 storkowerstrasse
 
-
-protokoll
+21:30 Protokoll
