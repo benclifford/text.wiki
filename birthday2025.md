@@ -96,7 +96,7 @@ tram 27
 
 <hr>
 
-20:24 sudkreux
+20:24 sudkreuz
 
 ringbahn
 
