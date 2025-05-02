@@ -92,7 +92,7 @@ tram 27
 
 20:09 gesunbrunnen
 
-[beer/bar on ICE 1717 with Deutschlandticket] :bullettrain_front: 
+[beer/bar on ICE 1717 with Deutschlandticket or VBB AB ticket] :bullettrain_front: 
 
 20:24 sudkreuz
 
