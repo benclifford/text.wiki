@@ -92,7 +92,8 @@ tram 27
 
 20:09 gesunbrunnen
 
-:bullettrain_front: [beer/bar on ICE 1717 with Deutschlandticket or VBB AB ticket https://github.com/benclifford/text/wiki/birthday2025] :bullettrain_side: 
+:bullettrain_front: beer/bar on ICE 1717 with Deutschlandticket or VBB AB ticket https://github.com/benclifford/text/wiki/birthday2025
+ :bullettrain_side: 
 
 20:24 sudkreuz
 
