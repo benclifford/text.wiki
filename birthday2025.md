@@ -78,7 +78,7 @@ tram 27
 
 [garten der welt cable car] :mountain_cableway: 
 
-19:00 blumberger damm
+18:45 blumberger damm
 
 <hr>
 
