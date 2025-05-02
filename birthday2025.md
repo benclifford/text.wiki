@@ -90,7 +90,7 @@ tram 27
 
 <hr>
 
-20:09 gesunbrunnen
+20:09 gesundbrunnen
 
 :bullettrain_front: beer/bar on ICE 1717 with Deutschlandticket or VBB AB ticket https://www.vbb.de/vbb-services/umsteigen-und-weiterfahren/bahn/#c1155  :bullettrain_side: 
 
