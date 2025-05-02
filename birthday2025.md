@@ -78,6 +78,10 @@ tram 27
 
 [garten der welt cable car] :mountain_cableway: 
 
+[stop at top of hill] look around
+
+[carry on 2nd part of cable car ... or https://www.gaertenderwelt.de/en/adventures/nature-bobsled-run/ ]
+
 18:45 blumberger damm
 
 <hr>
