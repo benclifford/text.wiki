@@ -98,7 +98,7 @@ or https://www.gaertenderwelt.de/en/adventures/nature-bobsled-run/
 
 20:09 gesundbrunnen
 
-:bullettrain_front: beer/bar on ICE 1717 with Deutschlandticket or VBB AB ticket https://www.vbb.de/vbb-services/umsteigen-und-weiterfahren/bahn/#c1155  :beer: :bullettrain_side: 
+:bullettrain_front: beer/bar on ICE 1717 (=> Leipzig) with Deutschlandticket or VBB AB ticket https://www.vbb.de/vbb-services/umsteigen-und-weiterfahren/bahn/#c1155  :beer: :bullettrain_side: 
 
 20:24 sudkreuz
 
