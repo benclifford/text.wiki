@@ -18,19 +18,19 @@
 
 <hr>
 
-13:49 walk into the woods
+13:49 walk into the woods :evergreen_tree: 
 
 <hr>
 
 14:12 kruggasse
 
-[F24 row-boat ferry (mystery timetable)]
+[F24 row-boat ferry (mystery timetable)] :boat: 
 
 14:42 ferry complete
 
 <hr>
 
-14:42 walk into the woods again
+14:42 walk into the woods again :evergreen_tree: 
 
 <hr>
 
@@ -52,7 +52,7 @@ tram 67/60
 
 16:00 Parkeisenbahn (round trip)
 
-[parkeisenbahn]
+[parkeisenbahn] :steam_locomotive: 
 
 16:31 round trip complete
 
@@ -76,7 +76,7 @@ tram 27
 
 18:15 kienberg
 
-[garten der welt cable car]
+[garten der welt cable car] :mountain_cableway: 
 
 19:00 blumberger damm
 
@@ -92,7 +92,7 @@ tram 27
 
 20:09 gesunbrunnen
 
-[beer/bar on ICE 1717 with Deutschlandticket]
+[beer/bar on ICE 1717 with Deutschlandticket] :bullettrain_front: 
 
 20:24 sudkreuz
 
@@ -106,8 +106,8 @@ ringbahn
 
 <hr>
 
-spaetiwalk
+spaetiwalk :beers: 
 
 <hr>
 
-21:30 Protokoll
+21:30 Protokoll :trophy: 
