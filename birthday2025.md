@@ -116,4 +116,4 @@ spaetiwalk :beers:
 
 <hr>
 
-21:30 Protokoll :trophy: 
+21:30 Protokoll :trophy:  boxhagener strasse 110
