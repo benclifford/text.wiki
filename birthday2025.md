@@ -82,9 +82,9 @@ tram 27
 
 <hr>
 
-19:12 blumberger damm
+19:00 blumberger damm
 
-[u5/u8]
+[BVG]
 
 20:09 gesundbrunnen
 
