@@ -12,7 +12,7 @@
 
 * 13:05 Elsterweder Platz (depart)
 
-[bus 161]
+[bus 169]
 
 * 13:49 Ordenheimer Strasse (arr)
 
