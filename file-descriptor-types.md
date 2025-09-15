@@ -28,8 +28,9 @@ userfaultfd
 io_uring
 various namespace fds from /proc/$pid/ns/*
 O_PATH path references (option to `open`)
+
 fsopen
-fsmount -- these two fs* calls don't have man pages, but there are various articles about them
+fsmount -- these two fs* calls don't have man pages, but there are various articles about them. here's one: https://brauner.io/2023/02/28/mounting-into-mount-namespaces.html
 ```
 
 userland:
