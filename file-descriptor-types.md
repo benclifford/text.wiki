@@ -5,6 +5,7 @@ so here are a few types:
 ```
 files
 - including device style files. see $ git grep 'struct file_operations' for a few *thousand*
+directories - for use with openat(2) and other *at syscalls
 berkeley sockets
 shared memory - shm_open
 shared memory - memfd_create
