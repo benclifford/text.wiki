@@ -4,7 +4,9 @@ so here are a few types:
 
 ```
 files
-- including device style files. see $ git grep 'struct file_operations' for a few *thousand*
+
+- including device style files. see $ git grep 'struct file_operations' for a few *thousand*. example: /dev/kvm with a lot of kvm-specific IOCTLs
+
 directories - for use with openat(2) and other *at syscalls. and inside getdents64. see dirfd for one way of getting one.
 O_PATH fds - "  to indicate a location in the filesystem tree and to perform operations that act purely at the file descriptor level." - option to open()
 
