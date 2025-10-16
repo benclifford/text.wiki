@@ -43,6 +43,12 @@ Constant numbers
 
 Constants that aren't 0 or 1 might be suspicious - why did you choose a 30 second timeout or a 10ms poll period vs other values? Perhaps make them into a named constant value defined somewhere, and put some discussion in the documentation: why did you choose that value? what happens if the value is much bigger? or much smaller? [this is coming from somewhere else that I've read about this - should be a reference to link to]
 
+Abbreviations
+-------------
+
+Don't use abbreviations except in cases where those abbreviations are already extremely well defined. Just because you think everyone knows an abbreviation you just made up doesn't make it true. Especially when everyone isn't deep in the codebase.
+
+
 Testing
 =======
 
