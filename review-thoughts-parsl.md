@@ -173,3 +173,10 @@ related, don't configure your editor to your own personal style and then push re
 Big formatting changes: if you want to introduce big formatting changes across the codebase, introduce an appropriate check into the CI workflow (as happens with flake8) to preserve/enforce that formatting rule as the codebase continues to change.
 
 don't commit cross codebase reformats as an "easy first contribution" - it might have been easy for you to press the reformat button. it's not super easy to review. it probably makes a merge conflict that needs manual fixup for every open PR and every devlepment branch
+
+
+Moving code
+===========
+
+When moving code around for tidyup, don't make bugfixes "on the way": if you're trying to debug why this broke things, it's easier to be able to tell if it was something with the move or something with the alleged "fix"
+
