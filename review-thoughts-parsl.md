@@ -137,6 +137,7 @@ at ``DEBUG`` level: tracing of non-state-change activity or extra info that is u
 
 Don't log periodic polling unless it is especially hang prone. 
 
+don't put ! at the end of messages. express intensity of surprise using log levels.
 
 
 Consider the future
