@@ -26,6 +26,8 @@ Don't have a mindset that you should be hiding your errors because your code is 
 
 ... but liberally raise exceptions: for the same reason that you probably aren't in a good place to catch exceptions, you're probably not in a good place to deal with other errors and you should usually prefer to raise an exception rather than trying to be clever in handling that error.
 
+Beware exceptions falling off the top of threads and tasks - this is a place where exceptions don't "naturally" propagate and you should put some thought into what happens: how can you catch at the very outer layer of your thread and pass the exception on in different form?  This especially causes problems in Parsl for hanging bugs that are summarised as "loop that must run forever stops running forever but nobody cares"
+
 
 
 Type annotations
